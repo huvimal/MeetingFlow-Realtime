@@ -1,0 +1,112 @@
+{
+  "scope": "Authored synthetic template groups with shared vocabulary; not independent or general meeting-quality evidence",
+  "algorithm": "Binary unigram/bigram logistic regression, actual batch gradient training",
+  "threshold_rule": "Validation F1 maximum with precision >=.9 and recall >=.25; lowest threshold on ties; reject all if none",
+  "threshold": 0.23,
+  "split_counts": {
+    "train": 80,
+    "validation": 32,
+    "test": 32
+  },
+  "splits": {
+    "train": {
+      "rows": 80,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positives": 0,
+      "false_negatives": 0
+    },
+    "validation": {
+      "rows": 32,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positives": 0,
+      "false_negatives": 0
+    },
+    "test": {
+      "rows": 32,
+      "accuracy": 0.75,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8,
+      "false_positives": 8,
+      "false_negatives": 0
+    }
+  },
+  "model_sha256": "860b5ff985c1de4e0f300164a33ec9b0c0248e7a3162adca72cc559b87495166",
+  "challenge": {
+    "rows": 10,
+    "accuracy": 0.5,
+    "precision": 0.375,
+    "recall": 1.0,
+    "f1": 0.5454545454545454,
+    "false_positives": 5,
+    "false_negatives": 0
+  },
+  "challenge_cases": [
+    {
+      "text": "I'll send the deployment checklist by Friday.",
+      "expected": true,
+      "score": 0.9727020482554777,
+      "predicted": true
+    },
+    {
+      "text": "I will update the onboarding guide by Tuesday.",
+      "expected": true,
+      "score": 0.6435054809533538,
+      "predicted": true
+    },
+    {
+      "text": "Let's review our launch plan.",
+      "expected": false,
+      "score": 0.33261383567260144,
+      "predicted": true
+    },
+    {
+      "text": "We could revisit this next month.",
+      "expected": false,
+      "score": 0.32444985050493513,
+      "predicted": true
+    },
+    {
+      "text": "Could someone check the budget?",
+      "expected": false,
+      "score": 0.06421509967341033,
+      "predicted": false
+    },
+    {
+      "text": "I will not send the report.",
+      "expected": false,
+      "score": 0.09042092817369043,
+      "predicted": false
+    },
+    {
+      "text": "I will send it only if legal approves.",
+      "expected": false,
+      "score": 0.2736617361238283,
+      "predicted": true
+    },
+    {
+      "text": "Yesterday I said I'll send the draft, but that is cancelled.",
+      "expected": false,
+      "score": 0.6899381336263422,
+      "predicted": true
+    },
+    {
+      "text": "The incident notes are mine; I'll share them tomorrow.",
+      "expected": true,
+      "score": 0.876772316608007,
+      "predicted": true
+    },
+    {
+      "text": "The sentence 'I will send the report' is just an example.",
+      "expected": false,
+      "score": 0.4210309372391412,
+      "predicted": true
+    }
+  ]
+}

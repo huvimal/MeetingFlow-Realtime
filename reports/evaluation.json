@@ -1,0 +1,47 @@
+{
+  "created_utc": "2026-11-18T14:18:17.655716+00:00",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "mode": "authored transcript replay and local manual correction; no live ASR or automatic diarization",
+  "unit_tests_passed": 12,
+  "real_network_checks": {
+    "real_localhost_websocket": true,
+    "real_localhost_http": true,
+    "asr_provider_calls": 0,
+    "checks": {
+      "session_token_isolation": true,
+      "websocket_wrong_token_denied": true,
+      "reconnect_missing_final_recovered": true,
+      "duplicate_idempotency": true,
+      "conflicting_event_rejected": true,
+      "concurrent_duplicate_single_commit": true,
+      "explicit_review_required": true,
+      "source_correction_invalidates_approval": true,
+      "provider_interruption_recovery": true,
+      "approved_only_export": true
+    },
+    "authored_replay": {
+      "input_frames": 12,
+      "unique_journal_events": 11,
+      "final_segments": 5,
+      "duplicate_frames": 1,
+      "ignored_frames": 1
+    },
+    "websocket_partial_ack_ms": 3.8653999799862504,
+    "replay_http_receipt_ms": {
+      "p50": 4.825449985219166,
+      "p95": 5.7419100019615135,
+      "samples": 12
+    },
+    "latency_scope": "Loopback acknowledgement/receipt, not acoustic finalization or live ASR latency",
+    "browser_interaction_tested": false
+  },
+  "model_evaluation_sha256": "4124b83375929d34fbda824b4bc35f35d176ba71c8d6c364d419f567806c4d47",
+  "source_sha256": {
+    "intent.py": "7dd34f808572ba610b8dadbb7f4f14d25f71cbb2cb240d0c094d8de5487707f8",
+    "store.py": "bb277769fd0446547f4ef79cc15492097c7127a1e54176c04328370317607c0a",
+    "app.py": "e928ca51f485fb58d6c50ecd77baf548a256d646e8bb263a233c7a8acd1919c1",
+    "replay.py": "f381dc5c3fae951299d64a5cf770b3a21f28177ee5b1b4d8ea8485c2d80f1344",
+    "check_stream.py": "e54aebd1c1fd33bc8e149fdc55956187e60979230cae6ae285e52a51c1d1c802"
+  }
+}

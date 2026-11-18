@@ -1,0 +1,32 @@
+{
+  "real_localhost_websocket": true,
+  "real_localhost_http": true,
+  "asr_provider_calls": 0,
+  "checks": {
+    "session_token_isolation": true,
+    "websocket_wrong_token_denied": true,
+    "reconnect_missing_final_recovered": true,
+    "duplicate_idempotency": true,
+    "conflicting_event_rejected": true,
+    "concurrent_duplicate_single_commit": true,
+    "explicit_review_required": true,
+    "source_correction_invalidates_approval": true,
+    "provider_interruption_recovery": true,
+    "approved_only_export": true
+  },
+  "authored_replay": {
+    "input_frames": 12,
+    "unique_journal_events": 11,
+    "final_segments": 5,
+    "duplicate_frames": 1,
+    "ignored_frames": 1
+  },
+  "websocket_partial_ack_ms": 3.8653999799862504,
+  "replay_http_receipt_ms": {
+    "p50": 4.825449985219166,
+    "p95": 5.7419100019615135,
+    "samples": 12
+  },
+  "latency_scope": "Loopback acknowledgement/receipt, not acoustic finalization or live ASR latency",
+  "browser_interaction_tested": false
+}
