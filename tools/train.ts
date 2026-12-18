@@ -1,10 +1,10 @@
 /** Trains the sentence classifier on data/train.jsonl and writes src/model.json. Settings are compared by cross-validation on the training sentences only. */
 import { writeFileSync } from 'node:fs'
 import { Classifier, features, KINDS, softmax, vector, type Model } from '../src/engine/classify'
-import { label, people, rows, type Row } from './rows'
+import { label, people, rows, shortRows, type Row } from './rows'
 
 type Example = { list: string[]; y: number }
-const all = rows('train'), names = people(all)
+const all = [...rows('train'), ...shortRows()], names = people(all)
 const examples: Example[] = all.map((r) => ({ list: features(r.text, names), y: KINDS.indexOf(label(r)) }))
 
 function train(set: Example[], decay: number, least: number, epochs = 300): Model {
@@ -34,7 +34,7 @@ function train(set: Example[], decay: number, least: number, epochs = 300): Mode
 const groups = all.map((r: Row & { task?: string }, i) => r.task ?? `${r.kind}-${i % 25}`), unique = [...new Set(groups)].sort()
 const fold = groups.map((g) => unique.indexOf(g) % 5)
 let best = { score: 0, decay: 0, least: 0 }
-for (const decay of [3e-5, 1e-4, 3e-4]) for (const least of [2, 3]) {
+for (const decay of [1e-4, 3e-4, 1e-3]) for (const least of [2, 3]) {
   let right = 0
   const bySure: [number, boolean][] = []
   for (let f = 0; f < 5; f++) {

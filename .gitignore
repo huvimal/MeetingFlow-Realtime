@@ -1,6 +1,11 @@
+node_modules/
+dist/
+.netlify/
+test-results/
+playwright-report/
 .venv/
-private/
 __pycache__/
 *.pyc
+private/
+python/reports/
 .env
-HUONG_DAN*.md
