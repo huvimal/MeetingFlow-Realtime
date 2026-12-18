@@ -1,0 +1,25 @@
+# The label "meetings" writes eight whole meetings again and prints them to the log.
+name: meetings
+on:
+  pull_request:
+    types: [labeled]
+permissions:
+  contents: read
+jobs:
+  write:
+    if: github.event.label.name == 'meetings'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env: {LLM_MODEL: "gemma2:9b", LLM_BASE_URL: "http://127.0.0.1:11434/v1"}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12"}
+      - name: Start Ollama
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama || true
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 60); do curl -fs http://127.0.0.1:11434/api/version && break || sleep 1; done
+          ollama pull "$LLM_MODEL"
+      - run: python tools/meetings.py
