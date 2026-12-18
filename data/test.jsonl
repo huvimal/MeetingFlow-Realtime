@@ -1,0 +1,451 @@
+{"kind": "past", "speaker": "Sơn", "text": "Mấy hôm trước mình đã gửi lịch giao hàng cho kho Bình Dương rồi, giờ kho họ đã nắm được thông tin về lịch giao hàng."}
+{"kind": "idea", "speaker": "Yến", "text": "Chuyện tuyến miền Tây này em cũng thấy có thể thử xem sao."}
+{"kind": "commit", "speaker": "Yến", "owner": "Yến", "task": "gửi lịch giao hàng cho kho Bình Dương", "deadline": "", "text": "Em gửi lịch giao hàng cho kho Bình Dương luôn."}
+{"kind": "question", "speaker": "Vy", "text": "Mở cửa hàng Cần Thơ thì ra sao, mấy anh chị có ý kiến gì không?"}
+{"kind": "info", "speaker": "Vy", "text": "Tuyến giao hàng miền Tây đang chuyển động tốt hơn tuần trước."}
+{"kind": "past", "speaker": "Yến", "text": "Vậy hóa đơn điện tháng này mình đã kiểm tra rồi, nhé."}
+{"kind": "info", "speaker": "Kiên", "text": "Hệ thống tổng đài giờ này hoạt động khá ổn rồi."}
+{"kind": "commit", "speaker": "Vy", "owner": "Vy", "task": "nhắc khách thanh toán đợt hai", "deadline": "", "text": "Mình sẽ liên hệ lại với khách hàng để nhắc anh ấy thanh toán đợt hai, đảm bảo mọi việc được xử lý nhanh chóng và hiệu quả."}
+{"kind": "commit", "speaker": "Hà", "owner": "Hà", "task": "rà soát điều khoản bảo hành", "deadline": "cuối tháng", "text": "Mình rà soát lại cái điều khoản bảo hành này cho đến cuối tháng, mọi người cứ yên tâm."}
+{"kind": "info", "speaker": "Hà", "text": "Về thị trường Cần Thơ, chúng ta có thể kỳ vọng sự tăng trưởng tích cực trong năm tới."}
+{"kind": "info", "speaker": "Nhung", "text": "Thưởng cuối năm năm nay dự kiến sẽ cao hơn năm ngoái một chút."}
+{"kind": "idea", "speaker": "Vy", "text": "Mình nghĩ có thể tham khảo thêm ý tưởng nhà cung cấp bao bì này, chứ nhỉ?"}
+{"kind": "assign", "speaker": "Quân", "owner": "Vy", "task": "nhắc khách thanh toán đợt hai", "deadline": "", "text": "Vy ơi, cậu nhớ nhắc khách bên này thanh toán đợt hai cho hợp đồng nhé, vì phần còn lại cũng quan trọng để chúng ta tiến hành giai đoạn tiếp theo."}
+{"kind": "decision", "speaker": "Kiên", "text": "Vậy là chúng ta thống nhất chọn hệ thống tổng đài A, phần mềm quản lý khách hàng tích hợp luôn."}
+{"kind": "assign", "speaker": "Yến", "owner": "Long", "task": "chạy lại báo cáo chi phí quảng cáo", "deadline": "", "text": "Long ơi, chạy ra báo cáo chi phí quảng cáo cho mình một chút nhé."}
+{"kind": "idea", "speaker": "Sơn", "text": "Mình thấy nếu kéo dài thời gian bảo hành ra một chút thì có lẽ sẽ thu hút được khách hàng hơn, nhưng cái này cũng phải cân nhắc kỹ lưỡng về mặt chi phí và logistics."}
+{"kind": "assign", "speaker": "Vy", "owner": "Sơn", "task": "đổi nhà in danh thiếp", "deadline": "sáng thứ Hai", "text": "Sơn ơi, đổi nhà in danh thiếp xíu nhé, sáng thứ Hai là deadline rồi."}
+{"kind": "past", "speaker": "Kiên", "text": "Sao lưu dữ liệu khách hàng đã được hoàn tất từ trước thời điểm hiện tại."}
+{"kind": "idea", "speaker": "Quân", "text": "Thế là, mình có môt suy nghĩ nhỏ về tuyến giao hàng miền Tây, chưa chắc là phù hợp, nhưng muốn được mọi người góp ý xem có khả thi hay không."}
+{"kind": "commit", "speaker": "Nhung", "owner": "Nhung", "task": "sao lưu dữ liệu khách hàng", "deadline": "chiều nay", "text": "Mình sẽ tự nhận làm việc sao lưu dữ liệu khách hàng, chiều nay xong."}
+{"kind": "assign", "speaker": "Sơn", "owner": "Quân", "task": "cấu hình lại máy in mã vạch", "deadline": "15/1", "text": "Quân ơi, máy in mã vạch nó hay bị lỗi nên em cấu hình lại cho nó ổn định, xong trước 15/1 nhé."}
+{"kind": "assign", "speaker": "Nhung", "owner": "Sơn", "task": "rà soát điều khoản bảo hành", "deadline": "", "text": "Sơn ơi, em rà soát kỹ điều khoản bảo hành cho anh nhé."}
+{"kind": "assign", "speaker": "Sơn", "owner": "Hà", "task": "cấu hình lại máy in mã vạch", "deadline": "đầu tuần sau", "text": "Hà, cấu hình lại máy in mã vạch cho em nhé, đầu tuần sau là xong ạ."}
+{"kind": "commit", "speaker": "Vy", "owner": "Vy", "task": "soạn biên bản nghiệm thu", "deadline": "", "text": "Mình sẽ soạn biên bản nghiệm thu nhé."}
+{"kind": "info", "speaker": "Vy", "text": "Thưởng cuối năm này nghe nói sẽ cao hơn năm ngoái một tí."}
+{"kind": "assign", "speaker": "Kiên", "owner": "Yến", "task": "viết hướng dẫn cho tổng đài", "deadline": "15/1", "text": "Yến ơi, em nghiên cứu kỹ xem hướng dẫn cho tổng đài cần bao gồm những nội dung gì, rồi trình bày lại cho mọi người nghe, thời hạn là 15/1 nhé."}
+{"kind": "idea", "speaker": "Nhung", "text": "Chưa biết sao, năm nay có thể làm tí phần thưởng cuối năm cho mọi người đây."}
+{"kind": "assign", "speaker": "Yến", "owner": "Long", "task": "nhắc khách thanh toán đợt hai", "deadline": "ngày kia", "text": "Long ơi, anh nhớ nhắc khách hàng thanh toán đợt hai vào ngày kia nhé."}
+{"kind": "decision", "speaker": "Hà", "text": "Như vậy, chúng ta đã thống nhất tuyến giao hàng miền Tây sẽ đi qua tỉnh An Giang và Long An."}
+{"kind": "question", "speaker": "Long", "text": "Bên cạnh những thành tích đã đạt được, em muốn hỏi về định hướng thưởng cuối năm năm nay."}
+{"kind": "decision", "speaker": "Sơn", "text": "Như vậy, chúng ta đã thống nhất sử dụng dịch vụ của công ty X do chất lượng bao bì tốt, giá cả hợp lý và thời gian giao hàng đảm bảo."}
+{"kind": "decision", "speaker": "Quân", "text": "Thống nhất hợp tác với nhà cung cấp ABC cho đơn hàng bao bì lần này."}
+{"kind": "past", "speaker": "Nhung", "text": "Trang chủ đã xong từ hồi tháng rồi."}
+{"kind": "assign", "speaker": "Hà", "owner": "Sơn", "task": "kiểm tra hóa đơn điện tháng này", "deadline": "trong 3 ngày nữa", "text": "Sơn ơi, kiểm tra hóa đơn điện tháng này cho mình trong 3 ngày nữa được không?"}
+{"kind": "assign", "speaker": "Sơn", "owner": "Vy", "task": "rà soát điều khoản bảo hành", "deadline": "", "text": "Vy ơi, rà soát lại cái điều khoản bảo hành cho mình."}
+{"kind": "decision", "speaker": "Vy", "text": "Như vậy chúng ta thống nhất, mở cửa hàng tại Cần Thơ với mô hình bán lẻ, tập trung vào sản phẩm mới nhất và chương trình khuyến mãi tri ân khách hàng trong tháng đầu tiên."}
+{"kind": "question", "speaker": "Vy", "text": "Tuyến giao hàng miền Tây hiện giờ ra sao rồi?"}
+{"kind": "info", "speaker": "Quân", "text": "Tuyến miền Tây này, hàng hoá vận chuyển lâu lắm, chả biết sao nó chậm thế."}
+{"kind": "commit", "speaker": "Hà", "owner": "Hà", "task": "rà soát điều khoản bảo hành", "deadline": "15/1", "text": "Mình rà soát điều khoản bảo hành xong trước 15/1."}
+{"kind": "question", "speaker": "Vy", "text": "Vậy thời gian bảo hành cho sản phẩm này là bao lâu ạ?"}
+{"kind": "decision", "speaker": "Sơn", "text": "Như vậy, chúng ta đã thống nhất triển khai tuyến giao hàng miền Tây theo mô hình hợp tác với các đại lý địa phương."}
+{"kind": "info", "speaker": "Hà", "text": "Nhà cung cấp bao bì tháng này giao hàng hơi chậm đấy."}
+{"kind": "question", "speaker": "Hà", "text": "Cái bao bì của bên kia bao giờ mới về nhỉ?"}
+{"kind": "assign", "speaker": "Yến", "owner": "Quân", "task": "rà soát điều khoản bảo hành", "deadline": "ngày kia", "text": "Quân ơi, ngày kia em rà soát kỹ lưỡng các điều khoản bảo hành cho mình nhé."}
+{"kind": "idea", "speaker": "Quân", "text": "Ăn cái chuyện miền Tây, liệu có ổn không, chưa ai thèm bận tâm cái đó đâu."}
+{"kind": "commit", "speaker": "Yến", "owner": "Yến", "task": "khảo sát mặt bằng ở Thủ Đức", "deadline": "chiều nay", "text": "Mình sẽ khảo sát mặt bằng ở khu vực Thủ Đức chiều nay, anh có yêu cầu gì mình chú ý thêm không?"}
+{"kind": "decision", "speaker": "Quân", "text": "Như vậy, chúng ta thống nhất tuyến giao hàng miền Tây sẽ ưu tiên đường bộ kết hợp đường thuỷ để đảm bảo tốc độ và hiệu quả vận chuyển."}
+{"kind": "question", "speaker": "Quân", "text": "Nhà cung cấp bao bì mà em nó bảo về giá cả thế, còn đâu cái báo giá rõ ràng?"}
+{"kind": "idea", "speaker": "Vy", "text": "Có thể cân nhắc thêm về gói thưởng cuối năm để nhân viên thêm động viên."}
+{"kind": "question", "speaker": "Hà", "text": "Thưởng cuối năm năm nay sẽ được tính như thế nào?"}
+{"kind": "commit", "speaker": "Long", "owner": "Long", "task": "đổi nhà in danh thiếp", "deadline": "ngày mai", "text": "Mình sẽ đổi nhà in danh thiếp, xong ngày mai."}
+{"kind": "info", "speaker": "Kiên", "text": "Hệ thống tổng đài giờ hoạt động ổn định hơn, ít lỗi treo như trước."}
+{"kind": "commit", "speaker": "Long", "owner": "Long", "task": "lập kế hoạch tuyển dụng quý tới", "deadline": "hôm nay", "text": "Mình sẽ lập kế hoạch tuyển dụng cho quý tới và hoàn thành hôm nay."}
+{"kind": "assign", "speaker": "Hà", "owner": "Sơn", "task": "đặt vé máy bay đi Hà Nội", "deadline": "", "text": "Sơn ơi, đặt vé máy bay đi Hà Nội giúp mình nhé."}
+{"kind": "past", "speaker": "Quân", "text": "Thôi, việc nhắc khách thanh toán đợt hai rồi xong từ hồi nãy."}
+{"kind": "commit", "speaker": "Long", "owner": "Long", "task": "lập kế hoạch tuyển dụng quý tới", "deadline": "thứ Ba tuần sau", "text": "Mình sẽ lập kế hoạch tuyển dụng cho quý tới và hoàn thành trước thứ Ba tuần sau."}
+{"kind": "idea", "speaker": "Nhung", "text": "À, nghe thử cái ý tưởng hệ thống tổng đài nghe xem sao, nếu được mình cũng đỡ phải đi ra rạch mỗi lần."}
+{"kind": "assign", "speaker": "Hà", "owner": "Yến", "task": "cấu hình lại máy in mã vạch", "deadline": "trước ngày 5/1", "text": "Yến, nghe kỹ, mình giao cho em cấu hình lại máy in mã vạch trước ngày 5/1 nhé."}
+{"kind": "idea", "speaker": "Yến", "text": "Có thể cân nhắc kéo dài thời gian bảo hành ra một chút, như một tháng hay hai tháng nữa, để khách hàng cảm thấy yên tâm hơn về sản phẩm, nhưng cần nghiên cứu kỹ xem tác động đến lợi nhuận sẽ là bao nhiêu."}
+{"kind": "assign", "speaker": "Hà", "owner": "Vy", "task": "sao lưu dữ liệu khách hàng", "deadline": "trước thứ Tư", "text": "Vy ơi, tuần này nhớ backup dữ liệu khách hàng cho tớ, trước thứ Tư là được."}
+{"kind": "past", "speaker": "Long", "text": "Cái việc check hóa đơn điện tháng này mình đã làm xong từ hồi tuần trước rồi, anh em."}
+{"kind": "info", "speaker": "Nhung", "text": "Thời gian bảo hành sản phẩm mới được điều chỉnh lên 12 tháng."}
+{"kind": "question", "speaker": "Quân", "text": "Thế anh/chị có biết nhà cung cấp bao bì đó còn hoạt động không, hiện tại nguồn cung cấp bao bì có ổn định không."}
+{"kind": "commit", "speaker": "Nhung", "owner": "Nhung", "task": "sao lưu dữ liệu khách hàng", "deadline": "chiều nay", "text": "Mình sẽ tự nhận sao lưu dữ liệu khách hàng, chiều nay."}
+{"kind": "info", "speaker": "Kiên", "text": "Linh hoạt hóa tuyến vận chuyển miền Tây là một điều cần thiết để đáp ứng nhu cầu thị trường hiện nay."}
+{"kind": "past", "speaker": "Hà", "text": "Việc sao lưu dữ liệu khách hàng đã hoàn tất theo kế hoạch từ thời điểm trước đó."}
+{"kind": "idea", "speaker": "Vy", "text": "Có thể cân nhắc thêm ý tưởng sử dụng nhà cung cấp bao bì ở Bình Dương, nguồn hàng ổn định mà giá cả cũng hợp lý."}
+{"kind": "decision", "speaker": "Long", "text": "Thống nhất thưởng cuối năm năm nay sẽ là 3 tháng lương, áp dụng cho tất cả nhân viên, trừ những nhân viên có kỷ luật vi phạm."}
+{"kind": "commit", "speaker": "Hà", "owner": "Hà", "task": "rà soát điều khoản bảo hành", "deadline": "tuần sau", "text": "Mình rà soát luôn điều khoản bảo hành này xong tuần sau gửi anh chị."}
+{"kind": "idea", "speaker": "Quân", "text": "Mình nghĩ có thể cân nhắc nhà cung cấp bao bì ở bên kia đường, tuy nhiên mình cũng chưa chắc chắn lắm về chất lượng và giá cả."}
+{"kind": "commit", "speaker": "Nhung", "owner": "Nhung", "task": "lập kế hoạch tuyển dụng quý tới", "deadline": "đầu tuần sau", "text": "Em sẽ lập kế hoạch tuyển dụng cho quý tới, hoàn thành trước đầu tuần sau ạ."}
+{"kind": "commit", "speaker": "Hà", "owner": "Hà", "task": "cấu hình lại máy in mã vạch", "deadline": "", "text": "Mình sẽ là người cấu hình lại máy in mã vạch."}
+{"kind": "assign", "speaker": "Nhung", "owner": "Hà", "task": "đổi nhà in danh thiếp", "deadline": "", "text": "Hà, đổi nhà in danh thiếp đi, cái nhà in cũ không ổn."}
+{"kind": "idea", "speaker": "Hà", "text": "Chúng ta có thể cân nhắc thêm nhà cung cấp bao bì này, nhưng cần nghiên cứu kỹ hơn về khả năng hợp tác và điều khoản."}
+{"kind": "commit", "speaker": "Nhung", "owner": "Nhung", "task": "lập kế hoạch tuyển dụng quý tới", "deadline": "hôm nay", "text": "Em sẽ lập kế hoạch tuyển dụng quý tới và hoàn thiện hôm nay."}
+{"kind": "decision", "speaker": "Sơn", "text": "Thưởng cuối năm năm nay, thống nhất 3 tháng lương, ai cũng như vậy."}
+{"kind": "idea", "speaker": "Nhung", "text": "Có thể cân nhắc mở rộng mạng lưới giao hàng đến khu vực miền Tây trong tương lai."}
+{"kind": "assign", "speaker": "Long", "owner": "Nhung", "task": "đàm phán lại giá thuê xe", "deadline": "cuối tuần này", "text": "Nhung ơi, em đàm phán lại giá thuê xe xíu nhé, cuối tuần này em hoàn thành được không ạ?"}
+{"kind": "idea", "speaker": "Kiên", "text": "Chúng ta có thể cân nhắc ý tưởng về hệ thống tổng đài hiện đại để nâng cao trải nghiệm khách hàng."}
+{"kind": "commit", "speaker": "Quân", "owner": "Quân", "task": "gửi lịch giao hàng cho kho Bình Dương", "deadline": "", "text": "Mình sẽ gửi lịch giao hàng cho kho Bình Dương."}
+{"kind": "past", "speaker": "Hà", "text": "Thưa các anh chị, việc rà soát điều khoản bảo hành đã hoàn tất từ trước."}
+{"kind": "commit", "speaker": "Yến", "owner": "Yến", "task": "gửi lịch giao hàng cho kho Bình Dương", "deadline": "", "text": "Mình sẽ gửi lịch giao hàng cho kho Bình Dương, nhé."}
+{"kind": "info", "speaker": "Sơn", "text": "Hệ thống tổng đài giờ lag ghê, gọi mãi mới được kết nối."}
+{"kind": "info", "speaker": "Quân", "text": "Nhà cung cấp bao bì này nói năng lịch sự, nhưng hàng hóa họ cung cấp mấy lần đều có dấu hiệu lỗi kỹ thuật, cứ phải kiểm tra kỹ lắm mới dùng được."}
+{"kind": "past", "speaker": "Kiên", "text": "Khảo sát Thủ Đức thì lâu rồi nó xong rồi."}
+{"kind": "assign", "speaker": "Vy", "owner": "Kiên", "task": "rà soát điều khoản bảo hành", "deadline": "sáng mai", "text": "Kiên, anh rà soát lại điều khoản bảo hành xong sáng mai nhé."}
+{"kind": "decision", "speaker": "Quân", "text": "Như vậy là chúng ta đã thống nhất về việc chuyển đổi hệ thống tổng đài sang phần mềm mới, nha."}
+{"kind": "past", "speaker": "Nhung", "text": "Công việc cấu hình lại máy in mã vạch đã hoàn tất từ vài ngày trước, anh em có thể yên tâm sử dụng bình thường."}
+{"kind": "question", "speaker": "Long", "text": "Thưởng cuối năm năm nay sẽ được tính dựa trên chỉ tiêu nào?"}
+{"kind": "assign", "speaker": "Nhung", "owner": "Yến", "task": "đặt vé máy bay đi Hà Nội", "deadline": "", "text": "Yến ơi, em đặt vé máy bay đi Hà Nội giùm anh nhé."}
+{"kind": "assign", "speaker": "Long", "owner": "Kiên", "task": "viết hướng dẫn cho tổng đài", "deadline": "ngày 25 tháng 12", "text": "Kiên ơi, em có thể chịu trách nhiệm viết hướng dẫn cho tổng đài, để đảm bảo lúc đó nhân viên có thể xử lý cuộc gọi một cách chuyên nghiệp và hiệu quả, thời hạn là ngày 25 tháng 12, được không?"}
+{"kind": "decision", "speaker": "Long", "text": "Đồng ý với phương án mở rộng mạng lưới giao hàng ở miền Tây theo trục từ Sài Gòn - Cần Thơ - Long Xuyên."}
+{"kind": "commit", "speaker": "Nhung", "owner": "Nhung", "task": "đổi nhà in danh thiếp", "deadline": "", "text": "Mình tự nhận làm việc, đổi nhà in danh thiếp cho đẹp hơn tí."}
+{"kind": "info", "speaker": "Long", "text": "Miền Tây giờ chờ lâu quá, đường đi xa lắc lắm."}
+{"kind": "question", "speaker": "Vy", "text": "Về hệ thống tổng đài mới, chúng ta đã tính đến vấn đề bảo mật dữ liệu chưa?"}
+{"kind": "question", "speaker": "Nhung", "text": "Mà cái nhà cung cấp bao bì hôm qua anh em nhắc đến thì sao rồi, có cập nhật gì không, à?"}
+{"kind": "commit", "speaker": "Yến", "owner": "Yến", "task": "kiểm tra hóa đơn điện tháng này", "deadline": "trước thứ Tư", "text": "Em check hóa đơn điện tháng này trước thứ Tư, mọi người."}
+{"kind": "commit", "speaker": "Vy", "owner": "Vy", "task": "cấu hình lại máy in mã vạch", "deadline": "trong tuần này", "text": "Mình sẽ cấu hình lại máy in mã vạch trong tuần này."}
+{"kind": "past", "speaker": "Nhung", "text": "Chụp ảnh sản phẩm mùa hè đã xong từ tuần trước, bộ hình gửi anh em qua email rồi, mọi người xem qua trước để có ý tưởng cho chiến dịch mùa hè này nhé."}
+{"kind": "commit", "speaker": "Vy", "owner": "Vy", "task": "lập kế hoạch tuyển dụng quý tới", "deadline": "sáng mai", "text": "Mình tự nhận sẽ làm luôn kế hoạch tuyển dụng quý tới, sáng mai có."}
+{"kind": "assign", "speaker": "Kiên", "owner": "Long", "task": "chạy lại báo cáo chi phí quảng cáo", "deadline": "chiều nay", "text": "Long ơi, chạy lại báo cáo chi phí quảng cáo cho anh chiều nay đi."}
+{"kind": "idea", "speaker": "Vy", "text": "Chắc là phải tham khảo thêm một vài đơn vị khác về bao bì, kiểu như vậy mới có thể so sánh và chọn được cái phù hợp nhất."}
+{"kind": "decision", "speaker": "Vy", "text": "Thống nhất dùng hệ thống tổng đài cloud của Viettel, số điện thoại giữ nguyên."}
+{"kind": "assign", "speaker": "Vy", "owner": "Hà", "task": "nhắc khách thanh toán đợt hai", "deadline": "", "text": "Hà, em có thể nhắc khách hàng về việc thanh toán đợt hai cho hợp đồng không, vì mình đang muốn chuyển sang giai đoạn tiếp theo."}
+{"kind": "past", "speaker": "Vy", "text": "Thực hiện công việc nhắc khách thanh toán đợt hai đã hoàn tất từ trước."}
+{"kind": "past", "speaker": "Nhung", "text": "Sao lưu dữ liệu khách hàng thì em đã hoàn thành từ trước rồi nhé."}
+{"kind": "decision", "speaker": "Nhung", "text": "Thì ra là tui, các anh chị thống nhất về tuyến giao hàng miền Tây là đi qua quốc lộ 1A luôn."}
+{"kind": "decision", "speaker": "Yến", "text": "Thế là, chúng ta đã thống nhất thời gian bảo hành sản phẩm là hai năm kể từ ngày mua hàng."}
+{"kind": "assign", "speaker": "Hà", "owner": "Long", "task": "viết hướng dẫn cho tổng đài", "deadline": "thứ Ba tuần sau", "text": "Long, tôi giao cho bạn viết hướng dẫn cho tổng đài, deadline là thứ Ba tuần sau."}
+{"kind": "info", "speaker": "Sơn", "text": "Nói chung năm nay thưởng cuối năm cũng được, anh em đều cố gắng hết sức chứ."}
+{"kind": "past", "speaker": "Long", "text": "Lịch giao hàng cho kho Bình Dương mình đã làm xong từ trước rồi, nhé."}
+{"kind": "assign", "speaker": "Yến", "owner": "Quân", "task": "lập kế hoạch tuyển dụng quý tới", "deadline": "trong tuần này", "text": "Quân, em có thể lập kế hoạch tuyển dụng cho quý tới trong tuần này không?"}
+{"kind": "idea", "speaker": "Hà", "text": "Mấy ý bảo hành như vậy cũng phải cân nhắc kỹ chứ."}
+{"kind": "assign", "speaker": "Sơn", "owner": "Kiên", "task": "viết hướng dẫn cho tổng đài", "deadline": "tuần sau", "text": "Kiên ơi, viết hướng dẫn cho tổng đài cho em tý, tuần sau là deadline."}
+{"kind": "idea", "speaker": "Vy", "text": "Chả biết cái thời gian bảo hành này ra sao, nghe có vẻ... hơi dài í mà."}
+{"kind": "assign", "speaker": "Vy", "owner": "Nhung", "task": "viết hướng dẫn cho tổng đài", "deadline": "sáng mai", "text": "Nhung, em có thể viết hướng dẫn cho tổng đài sáng mai nhé?"}
+{"kind": "commit", "speaker": "Long", "owner": "Long", "task": "cấu hình lại máy in mã vạch", "deadline": "", "text": "Chị, em konfig máy in mã vạch là được."}
+{"kind": "info", "speaker": "Sơn", "text": "Hệ thống tổng đài cần được cập nhật để nâng cao hiệu quả tiếp nhận và xử lý cuộc gọi."}
+{"kind": "idea", "speaker": "Kiên", "text": "Mở cửa hàng ở Cần Thơ cũng là một ý tưởng hay, nhưng cần nghiên cứu kỹ thị trường và nguồn nhân lực địa phương nữa, chứ chưa chắc ai nhận làm đâu."}
+{"kind": "assign", "speaker": "Nhung", "owner": "Kiên", "task": "kiểm tra hóa đơn điện tháng này", "deadline": "đầu tuần sau", "text": "Kiên ơi, kiểm tra hóa đơn điện tháng này cho tôi, đầu tuần sau nhé."}
+{"kind": "idea", "speaker": "Hà", "text": "À mà năm nay cứ tính xem thưởng cuối năm làm sao cho độc đáo được, kiểu như... chưa nghĩ ra."}
+{"kind": "commit", "speaker": "Sơn", "owner": "Sơn", "task": "đàm phán lại giá thuê xe", "deadline": "trước 5 giờ chiều nay", "text": "Mình cứ đàm phán lại giá thuê xe trước 5 giờ chiều nay nhé."}
+{"kind": "info", "speaker": "Long", "text": "Thị trường Cần Thơ đang có nhiều tiềm năng cho sự phát triển của chuỗi cửa hàng chúng ta."}
+{"kind": "question", "speaker": "Nhung", "text": "Tổng đài hiện tại nó có cập nhật giờ giấc công ty không?"}
+{"kind": "info", "speaker": "Yến", "text": "Nhà cung cấp bao bì số 3 ấy có cái hay là họ làm ra mẫu in ấn khá đẹp, phù hợp với thị trường hiện nay."}
+{"kind": "idea", "speaker": "Long", "text": "Chưa biết đường ra sao, nhưng cái ý tưởng giao hàng ra Tây thì nghe cũng có vẻ tiềm năng đấy."}
+{"kind": "info", "speaker": "Vy", "text": "Thời gian bảo hành năm nay được xem xét tăng lên một chút."}
+{"kind": "decision", "speaker": "Vy", "text": "Như vậy là chúng ta đã thống nhất chọn nhà cung cấp bao bì XYZ, nha."}
+{"kind": "commit", "speaker": "Vy", "owner": "Vy", "task": "chụp ảnh sản phẩm mùa hè", "deadline": "ngày mai", "text": "Em sẽ chụp ảnh sản phẩm mùa hè vào ngày mai."}
+{"kind": "info", "speaker": "Yến", "text": "Hệ thống tổng đài mới này nghe cũng khá là ổn áp, chứ không còn vấp víu như trước nữa, ạ."}
+{"kind": "decision", "speaker": "Sơn", "text": "Thế là chúng ta thống nhất, tuyến giao hàng miền Tây sẽ sử dụng xe tải chở hàng trực tiếp từ kho đến địa điểm."}
+{"kind": "question", "speaker": "Vy", "text": "Hệ thống tổng đài mới có ổn không?"}
+{"kind": "info", "speaker": "Hà", "text": "Cần Thơ là thị trường tiềm năng đấy."}
+{"kind": "question", "speaker": "Vy", "text": "Rồi tuyến miền Tây là sao, chưa có cập nhật."}
+{"kind": "past", "speaker": "Kiên", "text": "Chuyện gửi lịch giao hàng cho kho Bình Dương rồi từ hồi tuần trước, anh em khỏi lo."}
+{"kind": "info", "speaker": "Sơn", "text": "Tuyến giao hàng miền Tây hiện đang gặp phải một số khó khăn về mặt thời gian vận chuyển do mật độ đường giao thông chưa đồng bộ."}
+{"kind": "assign", "speaker": "Sơn", "owner": "Long", "task": "soạn biên bản nghiệm thu", "deadline": "sáng thứ Hai", "text": "Long ơi, bạn soạn biên bản nghiệm thu xong gửi cho mọi người trước sáng thứ Hai nhé."}
+{"kind": "assign", "speaker": "Hà", "owner": "Quân", "task": "kiểm tra hóa đơn điện tháng này", "deadline": "15/1", "text": "Quân ơi, nhớ kiểm tra hóa đơn điện tháng này giúp mình, đến ngày 15/1 mình cần cái báo cáo về chi phí điện."}
+{"kind": "info", "speaker": "Kiên", "text": "Nhà cung cấp bao bì này giá cả ổn, nhưng chất lượng chưa thực sự 만족."}
+{"kind": "idea", "speaker": "Nhung", "text": "Chả biết có ai mặn mà mướn công ty mình làm hệ thống tổng đài nữa không."}
+{"kind": "info", "speaker": "Quân", "text": "Năm nay thưởng cuối năm dự kiến cao hơn năm ngoái một tí đấy, nghe nói."}
+{"kind": "commit", "speaker": "Vy", "owner": "Vy", "task": "rà soát điều khoản bảo hành", "deadline": "cuối tháng", "text": "Em rà soát điều khoản bảo hành luôn, cuối tháng xong nhé."}
+{"kind": "info", "speaker": "Hà", "text": "Theo đánh giá của chúng tôi, hệ thống tổng đài hiện tại cần được nâng cấp để nâng cao hiệu quả hoạt động."}
+{"kind": "assign", "speaker": "Vy", "owner": "Nhung", "task": "nhắc khách thanh toán đợt hai", "deadline": "tuần sau", "text": "Nhung ơi, anh muốn em nhắc khách hàng về việc thanh toán đợt hai vào tuần sau nhé."}
+{"kind": "past", "speaker": "Hà", "text": "Chụp ảnh sản phẩm mùa hè em rồi, khỏi lo lắng gì đâu."}
+{"kind": "past", "speaker": "Hà", "text": "Việc nhắc khách thanh toán đợt hai đã hoàn tất từ trước, mọi người."}
+{"kind": "decision", "speaker": "Hà", "text": "Vậy là chọn nhà cung cấp X thì ok, bao bì đảm bảo chất lượng và giá cả hợp lý."}
+{"kind": "assign", "speaker": "Hà", "owner": "Quân", "task": "đặt vé máy bay đi Hà Nội", "deadline": "", "text": "Quân ơi, anh có thể đặt vé máy bay cho mình đi Hà Nội được không."}
+{"kind": "info", "speaker": "Yến", "text": "Nhà cung cấp bao bì này giao hàng hơi chậm, lần trước bị hoãn gần 1 tuần."}
+{"kind": "assign", "speaker": "Long", "owner": "Hà", "task": "kiểm tra hóa đơn điện tháng này", "deadline": "", "text": "Hà, bạn kiểm tra hóa đơn điện tháng này giúp."}
+{"kind": "assign", "speaker": "Long", "owner": "Nhung", "task": "đổi nhà in danh thiếp", "deadline": "ngày mai", "text": "Nhung ơi, đổi nhà in danh thiếp cho mình nhé, ngày mai xong ạ."}
+{"kind": "past", "speaker": "Long", "text": "Thôi, hóa đơn điện này mình đã kiểm tra xong từ tuần trước rồi, nhé."}
+{"kind": "commit", "speaker": "Yến", "owner": "Yến", "task": "gửi lịch giao hàng cho kho Bình Dương", "deadline": "", "text": "Mình gửi lịch giao hàng cho kho Bình Dương luôn cho tiện."}
+{"kind": "question", "speaker": "Yến", "text": "Trường hợp tuyến giao hàng miền Tây có thể áp dụng mô hình nào về thời gian giao nhận?"}
+{"kind": "question", "speaker": "Long", "text": "Nhà cung cấp bao bì có thể cung cấp mẫu in theo yêu cầu của chúng ta không?"}
+{"kind": "info", "speaker": "Vy", "text": "Theo đánh giá của chúng ta, thời gian bảo hành hai năm là hợp lý để đảm bảo quyền lợi cho khách hàng và cũng cân nhắc đến chi phí sản xuất."}
+{"kind": "decision", "speaker": "Quân", "text": "Vậy là chúng ta đã thống nhất, tuyến giao hàng miền Tây sẽ ưu tiên đường bộ cho tốc độ giao nhanh hơn nhé."}
+{"kind": "assign", "speaker": "Sơn", "owner": "Hà", "task": "soạn biên bản nghiệm thu", "deadline": "15/1", "text": "Hà, chị trông coi việc soạn biên bản nghiệm thu và nộp cho anh trước 15/1 nhé."}
+{"kind": "commit", "speaker": "Hà", "owner": "Hà", "task": "cấu hình lại máy in mã vạch", "deadline": "ngày mai", "text": "Mình nghĩ mình sẽ cấu hình lại máy in mã vạch, chắc ngày mai mọi người có thể thử lại xem đã ổn hơn chưa."}
+{"kind": "info", "speaker": "Kiên", "text": "Thực tế tuyến giao hàng miền Tây đang gặp không ít khó khăn do hệ thống đường sá chưa được đồng bộ, ảnh hưởng đến thời gian vận chuyển."}
+{"kind": "decision", "speaker": "Long", "text": "Thống nhất sử dụng nhà cung cấp bao bì A."}
+{"kind": "question", "speaker": "Sơn", "text": "Còn nhà cung cấp bao bì là mấy ông báo giá bao nhiêu rồi?"}
+{"kind": "past", "speaker": "Kiên", "text": "Về khảo sát mặt bằng ở Thủ Đức, cái đó thì mình đã hoàn thành từ trước tháng rồi ạ."}
+{"kind": "assign", "speaker": "Sơn", "owner": "Long", "task": "soạn biên bản nghiệm thu", "deadline": "trước thứ Tư", "text": "Long ơi, mày soạn biên bản nghiệm thu xong trước thứ Tư nhé."}
+{"kind": "commit", "speaker": "Hà", "owner": "Hà", "task": "gửi lịch giao hàng cho kho Bình Dương", "deadline": "hôm nay", "text": "Mình sẽ gửi lịch giao hàng cho kho Bình Dương hôm nay."}
+{"kind": "idea", "speaker": "Kiên", "text": "Chả biết làm sao mà sếp thấy được ý tưởng hệ thống tổng đài này có vẻ lôi cuốn, cơ mà vẫn chưa ai thèm động vào."}
+{"kind": "decision", "speaker": "Sơn", "text": "Như vậy, chúng ta thống nhất áp dụng tuyến giao hàng đường bộ cho khu vực miền Tây."}
+{"kind": "past", "speaker": "Nhung", "text": "Mấy cái điều khoản bảo hành em đã rà soát xong từ hồi tháng trước rồi."}
+{"kind": "assign", "speaker": "Yến", "owner": "Vy", "task": "viết hướng dẫn cho tổng đài", "deadline": "sáng mai", "text": "Vy ơi, sáng mai phải có hướng dẫn cho tổng đài xong nhé."}
+{"kind": "assign", "speaker": "Vy", "owner": "Hà", "task": "soạn biên bản nghiệm thu", "deadline": "trong 3 ngày nữa", "text": "Hà, bạn soạn biên bản nghiệm thu trong 3 ngày nữa nhé."}
+{"kind": "info", "speaker": "Sơn", "text": "Mở cửa hàng ở Cần Thơ có tiềm năng lớn, đặc biệt là đối với thị trường khách hàng mục tiêu của chúng ta."}
+{"kind": "assign", "speaker": "Hà", "owner": "Nhung", "task": "viết hướng dẫn cho tổng đài", "deadline": "trước thứ Tư", "text": "Nhung ơi, em rà soát lại hướng dẫn cho tổng đài lần này, chắc chắn phải chi tiết và dễ hiểu, rồi gửi cho mình trước thứ Tư nhé."}
+{"kind": "past", "speaker": "Quân", "text": "Sao lưu khách hàng rồi, tuần trước hoàn thành."}
+{"kind": "idea", "speaker": "Kiên", "text": "À, vậy là mấy anh chị cân nhắc ý tưởng nhà cung cấp bao bì này xem sao nhé."}
+{"kind": "commit", "speaker": "Yến", "owner": "Yến", "task": "đặt vé máy bay đi Hà Nội", "deadline": "đầu tuần sau", "text": "Em tự đặt vé máy bay đi Hà Nội, đầu tuần sau."}
+{"kind": "question", "speaker": "Hà", "text": "Thì thưởng cuối năm năm nay định làm như thế nào hả anh em?"}
+{"kind": "past", "speaker": "Hà", "text": "Giờ hướng dẫn tổng đài anh Hà đã hoàn thành từ hồi tuần trước rồi."}
+{"kind": "past", "speaker": "Quân", "text": "Báo cáo điều khoản bảo hành xong rồi, tầm tuần trước."}
+{"kind": "commit", "speaker": "Sơn", "owner": "Sơn", "task": "nhắc khách thanh toán đợt hai", "deadline": "thứ Sáu", "text": "Mình qua nhắc anh ấy thanh toán đợt hai trước thứ Sáu nhé."}
+{"kind": "question", "speaker": "Hà", "text": "Thì thưởng cuối năm năm nay định như thế nào?"}
+{"kind": "past", "speaker": "Hà", "text": "Thế là thiết kế trang chủ đã xong rồi nhé, mọi thứ đã hoàn thành từ trước."}
+{"kind": "info", "speaker": "Hà", "text": "Nhà cung cấp bao bì này hình như chất lượng giấy hơi kém."}
+{"kind": "question", "speaker": "Quân", "text": "Thì thưởng cuối năm năm nay như thế nào rồi mấy anh chị?"}
+{"kind": "info", "speaker": "Vy", "text": "Nhà cung cấp bao bì này làm ổn, giá cũng hợp lý."}
+{"kind": "assign", "speaker": "Kiên", "owner": "Vy", "task": "gửi lịch giao hàng cho kho Bình Dương", "deadline": "tuần sau", "text": "Vy ơi, tuần sau kho Bình Dương cần lịch giao hàng chi tiết từ anh em, anh mong Vy có thể gửi cho kho sớm nhất có thể."}
+{"kind": "commit", "speaker": "Yến", "owner": "Yến", "task": "rà soát điều khoản bảo hành", "deadline": "sáng mai", "text": "Mình rà soát lại cái điều khoản bảo hành này, sáng mai em gửi anh bản sửa đi cho nó chính xác."}
+{"kind": "assign", "speaker": "Kiên", "owner": "Sơn", "task": "lập kế hoạch tuyển dụng quý tới", "deadline": "thứ Ba tuần sau", "text": "Sơn, lập kế hoạch tuyển dụng quý tới, xong thứ Ba tuần sau nhé."}
+{"kind": "assign", "speaker": "Sơn", "owner": "Nhung", "task": "lập kế hoạch tuyển dụng quý tới", "deadline": "trước thứ Tư", "text": "Nhung, nghe kỹ, lập kế hoạch tuyển dụng cho quý tới, trước thứ Tư nhá."}
+{"kind": "question", "speaker": "Yến", "text": "Mở cửa hàng Cần Thơ là xong chưa."}
+{"kind": "info", "speaker": "Sơn", "text": "Hệ thống tổng đài lần này chậm chạp quá, chắc do mấy hôm tăng cường khách hàng."}
+{"kind": "info", "speaker": "Quân", "text": "Hệ thống tổng đài bây giờ chạy êm ru quá, anh em ạ."}
+{"kind": "assign", "speaker": "Quân", "owner": "Yến", "task": "đàm phán lại giá thuê xe", "deadline": "", "text": "Yến, đàm phán lại giá thuê xe xíu được không?"}
+{"kind": "info", "speaker": "Nhung", "text": "Nhà cung cấp bao bì này làm chất lượng khá ổn đấy nhé."}
+{"kind": "past", "speaker": "Yến", "text": "Này, kế hoạch tuyển dụng quý tới là mình đã làm từ trước rồi đấy nhé."}
+{"kind": "assign", "speaker": "Quân", "owner": "Long", "task": "kiểm tra hóa đơn điện tháng này", "deadline": "", "text": "Long ơi, hóa đơn điện tháng này xem kỹ lại giùm."}
+{"kind": "question", "speaker": "Quân", "text": "Cần Thơ thế nào rồi, mở được không?"}
+{"kind": "idea", "speaker": "Hà", "text": "Chúng ta có thể cân nhắc thời gian bảo hành một cách linh hoạt hơn, tùy theo từng sản phẩm."}
+{"kind": "commit", "speaker": "Sơn", "owner": "Sơn", "task": "viết hướng dẫn cho tổng đài", "deadline": "cuối tuần này", "text": "Em ráng dọn dẹp hết xong hướng dẫn tổng đài cuối tuần này nhé."}
+{"kind": "question", "speaker": "Long", "text": "Vậy theo các anh chị, việc mở rộng cửa hàng tại Cần Thơ có khả thi hay không?"}
+{"kind": "decision", "speaker": "Hà", "text": "Vậy là mình thống nhất thời gian bảo hành là hai năm, nhé."}
+{"kind": "past", "speaker": "Quân", "text": "Biên bản nghiệm thu đã xong từ trước rồi."}
+{"kind": "assign", "speaker": "Sơn", "owner": "Yến", "task": "đặt vé máy bay đi Hà Nội", "deadline": "trong tuần này", "text": "Yến, đặt vé máy bay đi Hà Nội cho mình trong tuần này nhé."}
+{"kind": "assign", "speaker": "Quân", "owner": "Long", "task": "đàm phán lại giá thuê xe", "deadline": "hôm nay", "text": "Long, mày đàm phán lại giá thuê xe đi, hôm nay xong nhé."}
+{"kind": "decision", "speaker": "Hà", "text": "Vậy chúng ta chốt nhà cung cấp A, giá và chất lượng hợp lý."}
+{"kind": "past", "speaker": "Nhung", "text": "Hóa đơn điện tháng này rồi, kiểm tra xong rồi, đâu cần làm thêm đâu."}
+{"kind": "idea", "speaker": "Nhung", "text": "Miền Tây này, ỡ có cách nào triển khai giao hàng được, cứ để ý xem sao, thử thách một tí."}
+{"kind": "info", "speaker": "Sơn", "text": "Tuyến giao hàng miền Tây chả dễ thở lắm, con đường xa, thời tiết nắng mưa thất thường, shipper bận rộn."}
+{"kind": "info", "speaker": "Hà", "text": "Nha, thời gian bảo hành sản phẩm lần này hình như dài hơn so với những đợt trước á."}
+{"kind": "assign", "speaker": "Hà", "owner": "Long", "task": "viết hướng dẫn cho tổng đài", "deadline": "đầu tuần sau", "text": "Long, viết hướng dẫn cho tổng đài xong đầu tuần sau nhé."}
+{"kind": "assign", "speaker": "Hà", "owner": "Vy", "task": "đổi nhà in danh thiếp", "deadline": "", "text": "Vy ơi, đổi nhà in danh thiếp mới đi."}
+{"kind": "question", "speaker": "Nhung", "text": "Sao chả ai cập nhật về tình hình tuyến giao hàng miền Tây nhỉ?"}
+{"kind": "commit", "speaker": "Quân", "owner": "Quân", "task": "chạy lại báo cáo chi phí quảng cáo", "deadline": "tuần sau", "text": "Chuyện quảng cáo em chạy lại báo cáo chi phí tuần sau."}
+{"kind": "question", "speaker": "Nhung", "text": "Về tuyến giao hàng miền Tây, các anh chị có dự kiến thời gian hoàn thành đường dây vận chuyển mới là bao lâu ạ?"}
+{"kind": "idea", "speaker": "Hà", "text": "Chờ chúng ta tham khảo thêm vài đơn giá nữa cho chắc."}
+{"kind": "info", "speaker": "Sơn", "text": "Theo đánh giá sơ bộ, thị trường Cần Thơ có tiềm năng khá lớn, nhất là nhu cầu về sản phẩm của chúng ta đang gia tăng rõ rệt ở khu vực miền Tây."}
+{"kind": "assign", "speaker": "Kiên", "owner": "Nhung", "task": "khảo sát mặt bằng ở Thủ Đức", "deadline": "tuần sau", "text": "Nhung ơi, tuần sau em khảo sát mặt bằng ở Thủ Đức nhé, ạ."}
+{"kind": "question", "speaker": "Yến", "text": "Về nhà cung cấp bao bì, chúng ta có thể cân nhắc thêm về khả năng đáp ứng nhu cầu xuất khẩu không?"}
+{"kind": "idea", "speaker": "Hà", "text": "Chả biết ý tưởng về thời gian bảo hành này có hợp lý không nhỉ."}
+{"kind": "assign", "speaker": "Quân", "owner": "Hà", "task": "thiết kế lại trang chủ", "deadline": "trước ngày 5/1", "text": "Hà, bạn hãy thiết kế lại trang chủ cho chúng ta, trước ngày 5/1."}
+{"kind": "past", "speaker": "Quân", "text": "Về phần việc rà soát điều khoản bảo hành, thì em đã hoàn tất từ mấy tuần trước rồi, bây giờ mọi thứ đã được cập nhật và ổn thỏa."}
+{"kind": "decision", "speaker": "Vy", "text": "Như vậy, chúng ta thống nhất mở cửa hàng ở Cần Thơ."}
+{"kind": "past", "speaker": "Quân", "text": "Khảo sát ở Thủ Đức rồi anh ơi, từ lâu lắm rồi đấy."}
+{"kind": "assign", "speaker": "Hà", "owner": "Sơn", "task": "kiểm tra hóa đơn điện tháng này", "deadline": "", "text": "Sơn, anh có thể kiểm tra hóa đơn điện tháng này giúp mọi người được không?"}
+{"kind": "past", "speaker": "Sơn", "text": "Thiết kế trang chủ xong rồi từ tháng trước ấy, chứ giờ đâu có làm gì thêm đâu."}
+{"kind": "past", "speaker": "Sơn", "text": "Bây giờ thì hướng dẫn cho tổng đài đã hoàn thành rồi, mọi thứ đã được thống nhất và gửi đi."}
+{"kind": "assign", "speaker": "Vy", "owner": "Yến", "task": "gửi lịch giao hàng cho kho Bình Dương", "deadline": "ngày 25 tháng 12", "text": "Yến ơi, em gửi lịch giao hàng cho kho Bình Dương đến ngày 25 tháng 12 nhé."}
+{"kind": "past", "speaker": "Hà", "text": "Về việc rà soát điều khoản bảo hành, thì em đã hoàn thành công việc này cách đây một thời gian rồi, mọi thứ đều đã được cập nhật và thống nhất."}
+{"kind": "past", "speaker": "Nhung", "text": "Vé máy bay đi Hà Nội đã được đặt từ tuần trước rồi, mọi người cứ yên tâm."}
+{"kind": "assign", "speaker": "Quân", "owner": "Sơn", "task": "đặt vé máy bay đi Hà Nội", "deadline": "", "text": "Sơn, đặt vé máy bay đi Hà Nội giúp em."}
+{"kind": "commit", "speaker": "Quân", "owner": "Quân", "task": "khảo sát mặt bằng ở Thủ Đức", "deadline": "cuối tháng", "text": "Mình sẽ khảo sát mặt bằng ở Thủ Đức, em tính đến cuối tháng là xong."}
+{"kind": "decision", "speaker": "Kiên", "text": "Qua thảo luận kỹ lưỡng, chúng ta đã thống nhất mức thưởng cuối năm năm nay là 3 tháng lương, dựa trên thành tích của mỗi cá nhân và sự đóng góp của tập thể."}
+{"kind": "commit", "speaker": "Nhung", "owner": "Nhung", "task": "rà soát điều khoản bảo hành", "deadline": "trong 3 ngày nữa", "text": "Em sẽ rà soát lại điều khoản bảo hành trong 3 ngày nữa."}
+{"kind": "question", "speaker": "Yến", "text": "Nói đi, hệ thống tổng đài mới của mình thì sao rồi, ạ?"}
+{"kind": "info", "speaker": "Hà", "text": "Công ty đã xem xét kỹ lưỡng về kết quả kinh doanh năm nay và có những điều chỉnh về mức thưởng cuối năm."}
+{"kind": "commit", "speaker": "Long", "owner": "Long", "task": "rà soát điều khoản bảo hành", "deadline": "sáng thứ Hai", "text": "Mình rà soát cái điều khoản bảo hành xong sáng thứ Hai là em gửi cho anh ý."}
+{"kind": "assign", "speaker": "Hà", "owner": "Sơn", "task": "soạn biên bản nghiệm thu", "deadline": "trước ngày 5/1", "text": "Sơn ơi, em soạn biên bản nghiệm thu này trước ngày 5/1 nhé."}
+{"kind": "commit", "speaker": "Kiên", "owner": "Kiên", "task": "chụp ảnh sản phẩm mùa hè", "deadline": "trước trưa mai", "text": "Em chụp ảnh sản phẩm mùa hè xong trước trưa mai nhé."}
+{"kind": "commit", "speaker": "Quân", "owner": "Quân", "task": "khảo sát mặt bằng ở Thủ Đức", "deadline": "trong tuần này", "text": "Mình khảo sát mặt bằng Thủ Đức xong trong tuần này, rồi báo cáo mọi người."}
+{"kind": "past", "speaker": "Nhung", "text": "Việc gửi lịch giao hàng cho kho Bình Dương đã hoàn tất từ trước."}
+{"kind": "decision", "speaker": "Hà", "text": "Như vậy chúng ta đã thống nhất dùng hệ thống tổng đài cloud cho năm tới."}
+{"kind": "past", "speaker": "Sơn", "text": "Vé máy bay Hà Nội rồi, xong từ bữa rồi này."}
+{"kind": "past", "speaker": "Vy", "text": "Mấy tuần nay khảo sát ở Thủ Đức đã hoàn thành rồi."}
+{"kind": "decision", "speaker": "Long", "text": "Thôi, chốt luôn nhà cung cấp A cho hợp lý và giá cả cũng phải chăng."}
+{"kind": "assign", "speaker": "Kiên", "owner": "Hà", "task": "đàm phán lại giá thuê xe", "deadline": "trước thứ Tư", "text": "Hà, mày đàm phán lại giá thuê xe trước thứ Tư được không?"}
+{"kind": "info", "speaker": "Nhung", "text": "Mở rộng thị trường về Cần Thơ là một cơ hội lớn cho chúng ta."}
+{"kind": "question", "speaker": "Long", "text": "Này, em có thể cho mình biết thêm về hệ thống tổng đài mới được không, ạ?"}
+{"kind": "idea", "speaker": "Long", "text": "Chưa chắc là miền Tây thị trường rộng như thế đâu, anh Long."}
+{"kind": "idea", "speaker": "Sơn", "text": "Mở cửa hàng Cần Thơ cũng là một ý, nhưng mình chưa biết bên nào rảnh để phụ trách."}
+{"kind": "info", "speaker": "Sơn", "text": "Nhà cung cấp bao bì này giá hơi cao so với những đơn vị khác."}
+{"kind": "info", "speaker": "Kiên", "text": "Tuyến giao hàng miền Tây thời gian qua khả năng vận chuyển gặp khá nhiều trục trặc vì điều kiện đường sá."}
+{"kind": "commit", "speaker": "Yến", "owner": "Yến", "task": "kiểm tra hóa đơn điện tháng này", "deadline": "cuối tháng", "text": "Mình sẽ kiểm tra hóa đơn điện tháng này cuối tháng nhé."}
+{"kind": "past", "speaker": "Vy", "text": "Việc gửi lịch giao hàng cho kho Bình Dương thì mình đã làm xong từ trước rồi nhé."}
+{"kind": "info", "speaker": "Quân", "text": "Nhà cung cấp bao bì này chắc là phải tăng giá lận, giá giấy bây giờ mà nhìn là biết rồi nhé."}
+{"kind": "info", "speaker": "Vy", "text": "Nhà cung cấp bao bì hôm nay chậm giao hàng mà hàng cũng dơ quá."}
+{"kind": "commit", "speaker": "Yến", "owner": "Yến", "task": "soạn biên bản nghiệm thu", "deadline": "ngày kia", "text": "Mình nghĩ mình sẽ soạn biên bản nghiệm thu, chắc ngày kia mình hoàn thành rồi đưa cho mọi người xem."}
+{"kind": "past", "speaker": "Nhung", "text": "Giá thuê xe đã được đàm phán xong từ trước rồi."}
+{"kind": "past", "speaker": "Quân", "text": "Máy in mã vạch hồi nào cũng xong rồi, không phải lo."}
+{"kind": "assign", "speaker": "Sơn", "owner": "Nhung", "task": "đặt vé máy bay đi Hà Nội", "deadline": "", "text": "Nhung, bạn đặt vé máy bay đi Hà Nội cho chúng ta nhé."}
+{"kind": "commit", "speaker": "Sơn", "owner": "Sơn", "task": "sao lưu dữ liệu khách hàng", "deadline": "trước thứ Tư", "text": "Mình sẽ làm sao lưu dữ liệu khách hàng xong trước thứ Tư để đảm bảo mọi thứ được ổn thỏa cho quý vị."}
+{"kind": "info", "speaker": "Yến", "text": "Nhà cung cấp bao bì này dịch vụ cũng khá ổn."}
+{"kind": "question", "speaker": "Quân", "text": "Bây giờ bảo hành mấy tháng, anh em?"}
+{"kind": "commit", "speaker": "Vy", "owner": "Vy", "task": "viết hướng dẫn cho tổng đài", "deadline": "đầu tuần sau", "text": "Mình tự nhận làm việc này, em biên soạn hướng dẫn cho tổng đài xong đầu tuần sau."}
+{"kind": "assign", "speaker": "Vy", "owner": "Long", "task": "rà soát điều khoản bảo hành", "deadline": "15/1", "text": "Long ơi, mày rà soát lại điều khoản bảo hành cho tao, nhớ là 15/1 là hạn chót."}
+{"kind": "commit", "speaker": "Vy", "owner": "Vy", "task": "cấu hình lại máy in mã vạch", "deadline": "trước 5 giờ chiều nay", "text": "Mình sẽ tự mình cấu hình lại máy in mã vạch đó, đảm bảo hoàn thành trước 5 giờ chiều nay."}
+{"kind": "info", "speaker": "Quân", "text": "Bảo hành lâu thì người mua cũng yên tâm, nhưng lâu quá chi phí sửa chữa cũng mệt mỏi đấy."}
+{"kind": "question", "speaker": "Kiên", "text": "Sao chưa có báo cáo về nhà cung cấp bao bì vậy?"}
+{"kind": "assign", "speaker": "Quân", "owner": "Nhung", "task": "sao lưu dữ liệu khách hàng", "deadline": "", "text": "Nhung ơi, nhớ sao lưu dữ liệu khách hàng nhé."}
+{"kind": "commit", "speaker": "Nhung", "owner": "Nhung", "task": "chạy lại báo cáo chi phí quảng cáo", "deadline": "trước 5 giờ chiều nay", "text": "Mình chạy lại báo cáo chi phí quảng cáo trước 5 giờ chiều nay."}
+{"kind": "idea", "speaker": "Quân", "text": "Mình nghĩ có thể khảo sát thêm mấy nhà cung cấp bao bì khác nữa."}
+{"kind": "assign", "speaker": "Nhung", "owner": "Long", "task": "gửi lịch giao hàng cho kho Bình Dương", "deadline": "", "text": "Long ơi, gửi lịch giao hàng cho kho Bình Dương giúp anh."}
+{"kind": "past", "speaker": "Hà", "text": "Công việc kiểm tra hóa đơn điện tháng này đã hoàn tất như đã báo cáo."}
+{"kind": "info", "speaker": "Vy", "text": "Tuyến giao hàng miền Tây này, khách hàng hơi khó tính đấy."}
+{"kind": "idea", "speaker": "Nhung", "text": "Mở cửa hàng ở Cần Thơ cũng được, nhưng chưa biết ai nhận làm."}
+{"kind": "assign", "speaker": "Vy", "owner": "Kiên", "task": "nhắc khách thanh toán đợt hai", "deadline": "ngày kia", "text": "Kiên, em nhớ nhắc khách hàng thanh toán đợt hai vào ngày kia nhé."}
+{"kind": "idea", "speaker": "Yến", "text": "Chả biết hệ thống tổng đài như thế có ổn không, hay thử xem sao."}
+{"kind": "decision", "speaker": "Yến", "text": "Như vậy là tụi mình đã đồng ý sử dụng nhà cung cấp bao bì A, giá cả hợp lý mà chất lượng cũng tốt."}
+{"kind": "question", "speaker": "Kiên", "text": "Chả hiểu sao hệ thống tổng đài lại báo lỗi liên tục thế này, mọi người có cách khắc phục nào không?"}
+{"kind": "info", "speaker": "Hà", "text": "Tuyến miền Tây chạy được ổn, anh em ở đó cố gắng lắm nhé."}
+{"kind": "assign", "speaker": "Quân", "owner": "Nhung", "task": "rà soát điều khoản bảo hành", "deadline": "đầu tuần sau", "text": "Nhung ơi, bạn rà soát kỹ các điều khoản bảo hành này cho mình, xong thì gửi bản chỉnh sửa qua email cho mình trước đầu tuần sau nhé."}
+{"kind": "question", "speaker": "Sơn", "text": "Nói là thưởng cuối năm năm nay có gì chứ?"}
+{"kind": "assign", "speaker": "Long", "owner": "Kiên", "task": "khảo sát mặt bằng ở Thủ Đức", "deadline": "trong tuần này", "text": "Kiên ơi, anh giao cho em khảo sát mặt bằng ở Thủ Đức, trong tuần này nhé."}
+{"kind": "commit", "speaker": "Quân", "owner": "Quân", "task": "gửi lịch giao hàng cho kho Bình Dương", "deadline": "ngày kia", "text": "Em gửi lịch giao hàng cho kho Bình Dương ngày kia nhé."}
+{"kind": "commit", "speaker": "Hà", "owner": "Hà", "task": "chụp ảnh sản phẩm mùa hè", "deadline": "trong 3 ngày nữa", "text": "Mình sẽ tập trung chụp ảnh sản phẩm mùa hè này, đảm bảo cho mình có bộ ảnh chất lượng tốt nhất và kịp thời, em sẽ hoàn tất trong 3 ngày nữa."}
+{"kind": "question", "speaker": "Quân", "text": "Thế tuyến giao hàng miền Tây mấy hôm nay nó ra sao rồi?"}
+{"kind": "question", "speaker": "Nhung", "text": "Thưa anh chị, về thưởng cuối năm, công ty có thể chia sẻ được kế hoạch cụ thể như thế nào không?"}
+{"kind": "question", "speaker": "Long", "text": "Theo số liệu thị trường năm ngoái, nhu cầu sản phẩm của chúng ta ở Cần Thơ tương đối cao, các anh chị có suy nghĩ gì về việc mở thêm cửa hàng tại khu vực đó?"}
+{"kind": "info", "speaker": "Long", "text": "Năm nay thưởng cuối năm nhìn chung cũng tạm ổn, chứ chả phải bết bát gì đâu."}
+{"kind": "idea", "speaker": "Yến", "text": "Mình có ý tưởng về phần thưởng cuối năm, chứ ai có ý kiến nào hay hơn không ạ."}
+{"kind": "question", "speaker": "Hà", "text": "Thế thưởng cuối năm năm nay ra sao?"}
+{"kind": "question", "speaker": "Yến", "text": "Thưa anh, về thời gian bảo hành, công ty chúng ta định sẽ áp dụng bao nhiêu?"}
+{"kind": "info", "speaker": "Long", "text": "Nhà cung cấp bao bì này toàn hứa hươu vượn mà chất lượng không ok đâu."}
+{"kind": "past", "speaker": "Yến", "text": "Sao lưu dữ liệu khách hàng là xong rồi, mấy anh chị yên tâm."}
+{"kind": "decision", "speaker": "Vy", "text": "Thưởng cuối năm năm nay là ba tháng lương, đã thống nhất rồi, ai còn ý kiến thưa?"}
+{"kind": "info", "speaker": "Kiên", "text": "Tổng đài mấy hôm nay hơi chậm trễ á."}
+{"kind": "decision", "speaker": "Quân", "text": "Vậy là chúng ta thống nhất mở cửa hàng ở Cần Thơ nhé."}
+{"kind": "assign", "speaker": "Long", "owner": "Sơn", "task": "lập kế hoạch tuyển dụng quý tới", "deadline": "", "text": "Sơn ơi, kế hoạch tuyển dụng quý tới nhớ lập cho mình nhé."}
+{"kind": "decision", "speaker": "Hà", "text": "Về tuyến giao hàng miền Tây, nhóm đã thống nhất ưu tiên sử dụng đường bộ kết hợp đường thủy, ưu tiên thời gian giao hàng nhanh, đảm bảo chất lượng hàng hóa và chi phí vận chuyển hợp lý."}
+{"kind": "decision", "speaker": "Yến", "text": "Như vậy, chúng ta đã thống nhất về việc mở cửa hàng mới tại thành phố Cần Thơ."}
+{"kind": "idea", "speaker": "Yến", "text": "Chả biết có ai rảnh rỗi để mình mài kỹ càng lên hệ thống tổng đài mới hay không, nhưng thỉnh thoảng nghe khách hàng gọi, mình cũng thấy hơi bất tiện, mình nghĩ có thể cân nhắc đến vấn đề này."}
+{"kind": "past", "speaker": "Yến", "text": "Hóa đơn điện tháng này em đã làm xong rồi mấy hôm nay, anh em."}
+{"kind": "decision", "speaker": "Nhung", "text": "Như vậy, chúng ta thống nhất thời gian bảo hành sản phẩm là hai năm kể từ ngày mua hàng cho khách hàng, đảm bảo quyền lợi và tăng sự tin tưởng của người tiêu dùng."}
+{"kind": "idea", "speaker": "Quân", "text": "Thôi, ý tưởng miền Tây mà, mình cứ thử xem sao trước đi."}
+{"kind": "commit", "speaker": "Quân", "owner": "Quân", "task": "sao lưu dữ liệu khách hàng", "deadline": "hôm nay", "text": "Mình làm sao lưu dữ liệu khách hàng hôm nay, em."}
+{"kind": "assign", "speaker": "Hà", "owner": "Vy", "task": "gửi lịch giao hàng cho kho Bình Dương", "deadline": "", "text": "Vy ơi, cho mình nhờ Vy gửi lịch giao hàng cho kho Bình Dương nhé."}
+{"kind": "commit", "speaker": "Kiên", "owner": "Kiên", "task": "chạy lại báo cáo chi phí quảng cáo", "deadline": "ngày mai", "text": "Mình chạy lại báo cáo chi phí quảng cáo cho anh nhé, ngày mai mình hoàn thành rồi ạ."}
+{"kind": "info", "speaker": "Sơn", "text": "Nhà cung cấp bao bì này thái độ cũng khá tốt, hợp tác cũng êm xuôi đấy nhé."}
+{"kind": "decision", "speaker": "Long", "text": "Được rồi, sau khi thảo luận kỹ lưỡng, chúng ta thống nhất thời hạn bảo hành sản phẩm sẽ là 12 tháng, tính từ ngày mua hàng."}
+{"kind": "assign", "speaker": "Nhung", "owner": "Quân", "task": "đặt vé máy bay đi Hà Nội", "deadline": "", "text": "Quân, bạn có thể đặt vé máy bay cho chuyến đi Hà Nội không?"}
+{"kind": "info", "speaker": "Quân", "text": "Năm nay thưởng cuối năm chắc ăn rồi, ai mà giỏi thì cũng được phần ăn sung."}
+{"kind": "commit", "speaker": "Long", "owner": "Long", "task": "chạy lại báo cáo chi phí quảng cáo", "deadline": "ngày 25 tháng 12", "text": "Em chạy lại báo cáo chi phí quảng cáo cho anh trước ngày 25 tháng 12."}
+{"kind": "decision", "speaker": "Yến", "text": "Vậy là chúng ta đã thống nhất, thưởng cuối năm năm nay sẽ là tiền mặt, 1 tháng lương."}
+{"kind": "idea", "speaker": "Vy", "text": "Mở cửa hàng ở Cần Thơ thì phải nghiên cứu thị trường kỹ lắm, không chỉ xem đơn thuần là dân số đông mà còn phải tính đến yếu tố thu nhập và tâm lý người tiêu dùng khu vực đó nữa."}
+{"kind": "idea", "speaker": "Hà", "text": "À, hệ thống tổng đài này cũng có thể cân nhắc, nhưng chả biết có ai nhận làm đâu, phải xem kỹ kỹ xem có phù hợp hay không."}
+{"kind": "past", "speaker": "Vy", "text": "Báo cáo chi phí quảng cáo đã được hoàn thành và gửi lên ban lãnh đạo trước đó."}
+{"kind": "assign", "speaker": "Vy", "owner": "Yến", "task": "cấu hình lại máy in mã vạch", "deadline": "đầu tuần sau", "text": "Yến, cấu hình lại máy in mã vạch cho được, đầu tuần sau nhé."}
+{"kind": "past", "speaker": "Nhung", "text": "Sao lưu dữ liệu khách hàng đã hoàn tất từ tháng trước rồi, chúng ta đã kiểm tra và đảm bảo dữ liệu được lưu trữ an toàn."}
+{"kind": "decision", "speaker": "Sơn", "text": "Vậy là thống nhất, Cần Thơ mở cửa hàng tháng chín!"}
+{"kind": "question", "speaker": "Yến", "text": "Thì thưởng cuối năm năm nay ra sao nhỉ?"}
+{"kind": "idea", "speaker": "Nhung", "text": "À, cái hệ thống tổng đài này nghe nói hay đấy, chờ em nghiên cứu kỹ xíu xem sao."}
+{"kind": "idea", "speaker": "Sơn", "text": "Chả biết hệ thống tổng đài này có khả thi không nữa, ai lại nhận việc này chứ."}
+{"kind": "past", "speaker": "Sơn", "text": "Nhắc khách thanh toán đợt hai rồi, mọi người."}
+{"kind": "info", "speaker": "Long", "text": "Hệ thống tổng đài hiện tại mình thấy vẫn hoạt động ổn, nhưng cần xem xét nâng cấp phần mềm để tối ưu hóa được thời gian chờ đợi cho khách hàng."}
+{"kind": "assign", "speaker": "Vy", "owner": "Nhung", "task": "cấu hình lại máy in mã vạch", "deadline": "thứ Sáu", "text": "Nhung ơi, cấu hình lại máy in mã vạch cho em xong thứ Sáu nhé."}
+{"kind": "question", "speaker": "Vy", "text": "Chà, thời gian bảo hành mấy tháng á?"}
+{"kind": "commit", "speaker": "Quân", "owner": "Quân", "task": "đặt vé máy bay đi Hà Nội", "deadline": "sáng thứ Hai", "text": "Mình đặt vé máy bay đi Hà Nội cho anh sáng thứ Hai luôn, khỏi lo."}
+{"kind": "past", "speaker": "Vy", "text": "Sao lưu khách hàng rồi, hồi tuần trước cơ."}
+{"kind": "assign", "speaker": "Long", "owner": "Hà", "task": "chụp ảnh sản phẩm mùa hè", "deadline": "cuối tháng", "text": "Hà ơi, bạn chụp ảnh sản phẩm mùa hè cho mình nhé, cần phải hoàn thành vào cuối tháng."}
+{"kind": "idea", "speaker": "Vy", "text": "Mình đang nghĩ về việc thử triển khai tuyến giao hàng cho miền Tây, nhưng chưa chắc chắn lắm, cần phải nghiên cứu thêm về thị trường và chi phí logistics."}
+{"kind": "assign", "speaker": "Yến", "owner": "Hà", "task": "nhắc khách thanh toán đợt hai", "deadline": "trước ngày 5/1", "text": "Hà, bạn nhắc khách thanh toán đợt hai trước ngày 5/1 nhé."}
+{"kind": "question", "speaker": "Vy", "text": "Sao hệ thống tổng đài hôm nay cập nhật chưa được ổn định nhỉ."}
+{"kind": "decision", "speaker": "Long", "text": "Chốt hạ là mở cửa hàng ở Cần Thơ rồi, anh em đồng ý chứ!"}
+{"kind": "decision", "speaker": "Kiên", "text": "Thống nhất áp dụng tuyến giao hàng đi đường bộ kết hợp đường thủy cho khu vực miền Tây."}
+{"kind": "commit", "speaker": "Long", "owner": "Long", "task": "đàm phán lại giá thuê xe", "deadline": "cuối tháng", "text": "Em tính chốt lại giá thuê xe cho luôn, cuối tháng là em xong."}
+{"kind": "decision", "speaker": "Kiên", "text": "Như vậy, kế hoạch mở cửa hàng mới tại Cần Thơ đã được chúng ta thống nhất."}
+{"kind": "assign", "speaker": "Hà", "owner": "Vy", "task": "đàm phán lại giá thuê xe", "deadline": "thứ Sáu", "text": "Vy ơi, đàm phán lại giá thuê xe với bên kia xong cho tớ trước thứ Sáu."}
+{"kind": "decision", "speaker": "Quân", "text": "Vậy là bọn mình đồng ý với hệ thống tổng đài A, chạy trên nền tảng B, rồi."}
+{"kind": "idea", "speaker": "Quân", "text": "À, có thể năm nay thêm chút thưởng cuối năm cho nhân viên, ý tưởng là vậy chứ chưa tính toán đâu."}
+{"kind": "decision", "speaker": "Vy", "text": "Rồi, vậy là chúng ta nhất trí mở cửa hàng mới ở Cần Thơ, ba tháng sau chúng mình bắt đầu hoạt động."}
+{"kind": "assign", "speaker": "Kiên", "owner": "Sơn", "task": "viết hướng dẫn cho tổng đài", "deadline": "", "text": "Sơn ơi, anh viết hướng dẫn cho tổng đài được không nhé?"}
+{"kind": "question", "speaker": "Yến", "text": "Mà thời gian bảo hành là bao lâu, em?"}
+{"kind": "commit", "speaker": "Yến", "owner": "Yến", "task": "chạy lại báo cáo chi phí quảng cáo", "deadline": "cuối tháng", "text": "Em sẽ chạy lại báo cáo chi phí quảng cáo, anh, để cuối tháng cho mọi người nắm rõ số liệu."}
+{"kind": "question", "speaker": "Yến", "text": "Vậy thời gian bảo hành sản phẩm chúng ta định hướng như thế nào ạ?"}
+{"kind": "past", "speaker": "Vy", "text": "Thiết kế trang chủ là xong từ lâu rồi, ko cần phải đâu thêm gì nữa ạ\"."}
+{"kind": "assign", "speaker": "Long", "owner": "Nhung", "task": "cấu hình lại máy in mã vạch", "deadline": "", "text": "Nhung, cấu hình lại máy in mã vạch coi."}
+{"kind": "info", "speaker": "Kiên", "text": "Cần Thơ người mua đông, mà cửa hàng hiện tại còn chưa có, thị trường nó còn lắm tiềm năng đấy."}
+{"kind": "commit", "speaker": "Hà", "owner": "Hà", "task": "đàm phán lại giá thuê xe", "deadline": "trước 5 giờ chiều nay", "text": "Mình đàm phán lại giá thuê xe trước 5 giờ chiều nay."}
+{"kind": "assign", "speaker": "Long", "owner": "Yến", "task": "rà soát điều khoản bảo hành", "deadline": "thứ Ba tuần sau", "text": "Yến, bạn vui lòng rà soát kỹ điều khoản bảo hành và gửi bản cập nhật cho tôi trước thứ Ba tuần sau."}
+{"kind": "assign", "speaker": "Kiên", "owner": "Long", "task": "đàm phán lại giá thuê xe", "deadline": "", "text": "Long, anh có thể đàm phán lại giá thuê xe được không?"}
+{"kind": "decision", "speaker": "Yến", "text": "Như vậy là chúng ta đã thống nhất, hệ thống tổng đài sẽ hoạt động theo mô hình dựa trên đám mây nhé."}
+{"kind": "assign", "speaker": "Long", "owner": "Nhung", "task": "chụp ảnh sản phẩm mùa hè", "deadline": "ngày kia", "text": "Nhung, anh giao cho em chụp ảnh sản phẩm mùa hè, em hoàn thành vào ngày kia nhé."}
+{"kind": "commit", "speaker": "Sơn", "owner": "Sơn", "task": "khảo sát mặt bằng ở Thủ Đức", "deadline": "sáng mai", "text": "Mình khảo sát mặt bằng Thủ Đức sáng mai rồi báo cáo lại mọi người."}
+{"kind": "info", "speaker": "Quân", "text": "Thời gian bảo hành sản phẩm nên được gia tăng một chút để khách hàng yên tâm hơn."}
+{"kind": "past", "speaker": "Nhung", "text": "Việc viết hướng dẫn cho tổng đài chúng tôi đã hoàn thành từ tháng trước rồi, mọi người có thể tham khảo file đính kèm trong thư mời họp này."}
+{"kind": "info", "speaker": "Long", "text": "Thưởng năm nay chắc chắn là cao hơn năm ngoái."}
+{"kind": "commit", "speaker": "Long", "owner": "Long", "task": "gửi lịch giao hàng cho kho Bình Dương", "deadline": "thứ Sáu", "text": "Em gửi lịch giao hàng cho kho Bình Dương thứ Sáu cho anh."}
+{"kind": "info", "speaker": "Sơn", "text": "Về thị trường Cần Thơ, tôi nghĩ tiềm năng phát triển còn khá lớn."}
+{"kind": "decision", "speaker": "Yến", "text": "Như vậy, chúng ta thống nhất ưu tiên tuyến giao hàng miền Tây bằng đường bộ."}
+{"kind": "info", "speaker": "Vy", "text": "Chuyến xe ra miền Tây hôm qua mà, chắc nắng quá, toàn anh tài xế than phiền."}
+{"kind": "info", "speaker": "Long", "text": "Thưởng cuối năm năm nay chắc chắn là ngon, anh em yên tâm."}
+{"kind": "assign", "speaker": "Kiên", "owner": "Vy", "task": "đặt vé máy bay đi Hà Nội", "deadline": "", "text": "Vy ơi, em đặt vé máy bay đi Hà Nội cho mình nhé."}
+{"kind": "info", "speaker": "Kiên", "text": "Hệ thống tổng đài mới này, phải công nhận là nó đỡ vướng víu hơn trước nhiều, chuyển cuộc gọi cũng nhanh hơn, khách hàng gọi vào cũng thấy rõ ràng hơn mục đích liên lạc."}
+{"kind": "assign", "speaker": "Nhung", "owner": "Sơn", "task": "thiết kế lại trang chủ", "deadline": "", "text": "Sơn, mày thiết kế lại trang chủ cho mình nhé."}
+{"kind": "decision", "speaker": "Vy", "text": "Như vậy, chúng ta đã thống nhất chọn nhà cung cấp \"X\" nhé, với mức giá và chất lượng phù hợp nhất."}
+{"kind": "commit", "speaker": "Quân", "owner": "Quân", "task": "nhắc khách thanh toán đợt hai", "deadline": "ngày 25 tháng 12", "text": "Mình sẽ liên hệ lại với khách hàng để nhắc nhở thanh toán đợt hai trước ngày 25 tháng 12, anh chị cứ yên tâm."}
+{"kind": "assign", "speaker": "Long", "owner": "Sơn", "task": "đổi nhà in danh thiếp", "deadline": "", "text": "Sơn, đổi nhà in danh thiếp cho mình nhé."}
+{"kind": "commit", "speaker": "Vy", "owner": "Vy", "task": "viết hướng dẫn cho tổng đài", "deadline": "trong 3 ngày nữa", "text": "Em làm luôn hướng dẫn cho tổng đài trong 3 ngày nữa, anh."}
+{"kind": "commit", "speaker": "Nhung", "owner": "Nhung", "task": "cấu hình lại máy in mã vạch", "deadline": "trước thứ Tư", "text": "Em tự nhận nhiệm vụ cấu hình lại máy in mã vạch, chắc là xong trước thứ Tư nhé."}
+{"kind": "info", "speaker": "Long", "text": "Mở rộng thị trường tại Cần Thơ được đánh giá có tiềm năng khá cao."}
+{"kind": "assign", "speaker": "Long", "owner": "Vy", "task": "đặt vé máy bay đi Hà Nội", "deadline": "cuối tháng", "text": "Vy ơi, em đặt vé máy bay đi Hà Nội cho anh trước ngày cuối tháng nhé."}
+{"kind": "info", "speaker": "Yến", "text": "Nhà cung cấp bao bì này hồi trước giao hàng chậm lắm mà giờ đỡ rồi."}
+{"kind": "commit", "speaker": "Vy", "owner": "Vy", "task": "cấu hình lại máy in mã vạch", "deadline": "trước trưa mai", "text": "Em sẽ cấu hình lại máy in mã vạch trước trưa mai."}
+{"kind": "question", "speaker": "Quân", "text": "Nói đi, anh/chị có biết nhà cung cấp bao bì nào tốt không, chứ mấy cái này mình đang lo lắng lắm."}
+{"kind": "idea", "speaker": "Vy", "text": "À, tuyến miền Tây thì... tạm thời có thể thử, coi sao."}
+{"kind": "past", "speaker": "Quân", "text": "Sao lưu dữ liệu khách hàng mình đã hoàn tất rồi từ tuần trước, mọi thứ đều ổn."}
+{"kind": "info", "speaker": "Quân", "text": "Hạn bảo hành sản phẩm năm nay được điều chỉnh là 12 tháng."}
+{"kind": "info", "speaker": "Vy", "text": "Nhà cung cấp bao bì này chắc cũng lâu năm rồi, mà làm ra sản phẩm cũng tạm ổn đấy."}
+{"kind": "info", "speaker": "Hà", "text": "Thưởng cuối năm năm nay chắc tầm tương đương năm ngoái thôi, mọi người chờ xíu thông báo chính thức từ bộ phận nhân sự."}
+{"kind": "past", "speaker": "Sơn", "text": "Thiết kế trang chủ đã xong từ tuần trước rồi."}
+{"kind": "question", "speaker": "Vy", "text": "Vậy thưởng cuối năm năm nay định ra sao?"}
+{"kind": "commit", "speaker": "Kiên", "owner": "Kiên", "task": "chụp ảnh sản phẩm mùa hè", "deadline": "trước 5 giờ chiều nay", "text": "Mình sẽ chụp ảnh sản phẩm mùa hè trước 5 giờ chiều nay."}
+{"kind": "past", "speaker": "Sơn", "text": "Ôi, biên bản nghiệm thu nó đã xong từ hồi nãy rồi, anh Sơn."}
+{"kind": "idea", "speaker": "Yến", "text": "Việc mở rộng thị trường tại Cần Thơ là một gợi ý đáng cân nhắc, chúng ta cần tìm hiểu kỹ hơn về thị trường và khả năng phát triển tại khu vực này."}
+{"kind": "assign", "speaker": "Sơn", "owner": "Yến", "task": "đàm phán lại giá thuê xe", "deadline": "trước trưa mai", "text": "Yến ơi, mày thương lượng lại giá thuê xe cho tao trước trưa mai nhé."}
+{"kind": "idea", "speaker": "Vy", "text": "Mình nghĩ có thể thêm bảo hành 6 tháng nữa, chứ lâu quá cũng mệt."}
+{"kind": "idea", "speaker": "Long", "text": "Chờ xíu xem thị trường Cần Thơ thế nào, có khả năng thu hút khách hàng không nhé."}
+{"kind": "decision", "speaker": "Nhung", "text": "Như vậy, chúng ta thống nhất hợp tác với công ty A để cung cấp bao bì cho sản phẩm lần này."}
+{"kind": "idea", "speaker": "Sơn", "text": "Chả là em nghĩ cứ cho thêm một tháng bảo hành nữa cũng được, cho khách yên tâm chứ."}
+{"kind": "decision", "speaker": "Hà", "text": "Như vậy, chúng ta đã thống nhất chọn nhà cung cấp bao bì ABC cho lô hàng sắp tới."}
+{"kind": "assign", "speaker": "Yến", "owner": "Long", "task": "khảo sát mặt bằng ở Thủ Đức", "deadline": "trước thứ Tư", "text": "Long ơi, em khảo sát mặt bằng ở Thủ Đức giúp anh trước thứ Tư nhé."}
+{"kind": "info", "speaker": "Nhung", "text": "Theo đánh giá ban đầu, chất lượng bao bì của nhà cung cấp ABC có phần vượt trội so với các nhà cung cấp khác."}
+{"kind": "decision", "speaker": "Yến", "text": "Vậy là chúng ta đồng ý, tuyến giao hàng miền Tây sẽ ưu tiên sử dụng đường bộ để đảm bảo tốc độ vận chuyển."}
+{"kind": "info", "speaker": "Yến", "text": "Hệ thống tổng đài giờ nó hoạt động cũng khá ổn áp rồi, nhỉ?"}
+{"kind": "assign", "speaker": "Vy", "owner": "Long", "task": "rà soát điều khoản bảo hành", "deadline": "sáng mai", "text": "Long ơi, sáng mai rà soát kỹ điều khoản bảo hành cho mình nhé."}
+{"kind": "past", "speaker": "Vy", "text": "Hồi chiều mình đã dọn cho máy in mã vạch rồi á."}
+{"kind": "decision", "speaker": "Vy", "text": "Vậy là bọn mình nhất trí mở cửa hàng ở Cần Thơ, bắt đầu từ tháng sau nhá."}
+{"kind": "assign", "speaker": "Sơn", "owner": "Quân", "task": "chụp ảnh sản phẩm mùa hè", "deadline": "trong 3 ngày nữa", "text": "Quân ơi, chụp ảnh sản phẩm hè cho mình trong 3 ngày nữa nhé."}
+{"kind": "idea", "speaker": "Yến", "text": "Chúng ta có thể cân nhắc khả năng mở rộng mạng lưới giao hàng đến khu vực miền Tây, điều này có thể mang đến nhiều cơ hội mới."}
+{"kind": "decision", "speaker": "Sơn", "text": "Như vậy, chúng ta thống nhất thời gian bảo hành sản phẩm là 12 tháng."}
+{"kind": "decision", "speaker": "Yến", "text": "Thôi, tháng này là tháng cuối rồi, chúng ta chốt lại là thưởng năm nay cho ai cũng thêm 1 tháng lương, rồi ai có thành tích xuất sắc thì thêm 1 tháng nữa nhá."}
+{"kind": "decision", "speaker": "Long", "text": "Như vậy, chúng ta thống nhất thời gian bảo hành cho sản phẩm là hai năm."}
+{"kind": "decision", "speaker": "Yến", "text": "Vậy là đã thống nhất về mức thưởng cuối năm cho mọi người năm nay nhé, ai cũng đều được thưởng công bằng, xứng đáng với nỗ lực của mình."}
+{"kind": "info", "speaker": "Vy", "text": "Tuyến giao hàng miền Tây hiện đang gặp một số thách thức về thời gian vận chuyển."}
+{"kind": "idea", "speaker": "Vy", "text": "Chúng ta cần cân nhắc kỹ lưỡng về thị trường và nhu cầu tại Cần Thơ trước khi đưa ra quyết định về việc mở rộng."}
+{"kind": "info", "speaker": "Kiên", "text": "Bảo hành hai năm thì cũng tạm ổn, thời gian này người ta cũng thường xài được đâu."}
+{"kind": "commit", "speaker": "Yến", "owner": "Yến", "task": "lập kế hoạch tuyển dụng quý tới", "deadline": "trước thứ Tư", "text": "Mình sẽ lập kế hoạch tuyển dụng cho quý tới, anh em cứ yên tâm, mình sẽ hoàn thành trước thứ Tư."}
+{"kind": "idea", "speaker": "Yến", "text": "Cần Thơ cũng phải tính thử xem, thị trường đó ra sao nữa."}
+{"kind": "info", "speaker": "Long", "text": "Nhà cung cấp bao bì này làm nhanh, mà giá cả cũng hợp lý."}
+{"kind": "past", "speaker": "Vy", "text": "Mấy cái lịch giao hàng cho kho Bình Dương là em đã xửa xong từ hồi sáng rồi."}
+{"kind": "past", "speaker": "Hà", "text": "Vé đi Hà Nội rồi, mà hôm trước đã xong."}
+{"kind": "question", "speaker": "Quân", "text": "Miền Tây giao hàng thế nào mà chưa có ai cập nhật."}
+{"kind": "assign", "speaker": "Hà", "owner": "Nhung", "task": "gửi lịch giao hàng cho kho Bình Dương", "deadline": "", "text": "Nhung ơi, chị giao việc cho em gửi lịch giao hàng cho kho Bình Dương nhé."}
+{"kind": "question", "speaker": "Yến", "text": "Chắc là thời gian bảo hành của sản phẩm này bao lâu nhỉ?"}
+{"kind": "info", "speaker": "Vy", "text": "Nhà cung cấp bao bì này, em thấy giá cả cũng khá hợp lí mà chất lượng ổn áp á, chị."}
+{"kind": "info", "speaker": "Yến", "text": "Theo như em nghiên cứu thị trường, Cần Thơ đang là điểm nóng cho những thương hiệu thời trang trẻ vì người trẻ ở đây rất sành điệu và đón đầu xu hướng."}
+{"kind": "idea", "speaker": "Long", "text": "Mà hệ thống tổng đài này cũng có vẻ hay ho, chứ bộ, mọi người thử mài múa xem sao\"."}
+{"kind": "assign", "speaker": "Nhung", "owner": "Kiên", "task": "đàm phán lại giá thuê xe", "deadline": "15/1", "text": "Kiên, mày đàm phán lại giá thuê xe, xong trước 15/1 nhé."}
+{"kind": "past", "speaker": "Quân", "text": "Về việc đổi nhà in danh thiếp, cái này bọn mình đã hoàn tất từ tuần trước rồi, các anh chị cứ yên tâm."}
+{"kind": "info", "speaker": "Yến", "text": "Tuyến miền Tây chạy khá ổn mà, nhé."}
+{"kind": "assign", "speaker": "Hà", "owner": "Long", "task": "chạy lại báo cáo chi phí quảng cáo", "deadline": "cuối tháng", "text": "Long ơi, anh chạy lại báo cáo chi phí quảng cáo cho em, cuối tháng là deadline."}
+{"kind": "decision", "speaker": "Hà", "text": "Vậy là chúng ta thống nhất mở cửa hàng mới tại Cần Thơ."}
+{"kind": "info", "speaker": "Nhung", "text": "Chả là thời gian bảo hành của dòng sản phẩm này được kéo dài hơn tí nữa, nhé."}
+{"kind": "idea", "speaker": "Quân", "text": "Cần Thơ thị trường cũng tiềm năng đấy."}
+{"kind": "past", "speaker": "Nhung", "text": "Mấy cái khảo sát ở Thủ Đức đã xong rồi từ hồi tháng trước đó."}
+{"kind": "commit", "speaker": "Sơn", "owner": "Sơn", "task": "thiết kế lại trang chủ", "deadline": "sáng mai", "text": "Mình sẽ làm lại trang chủ sáng mai."}
+{"kind": "commit", "speaker": "Yến", "owner": "Yến", "task": "lập kế hoạch tuyển dụng quý tới", "deadline": "", "text": "Em sẽ lập kế hoạch tuyển dụng cho quý tới, nhé."}
+{"kind": "decision", "speaker": "Quân", "text": "Như vậy, chúng ta đã thống nhất với việc sẽ tập trung nguồn lực để mở rộng cửa hàng ở Cần Thơ vào quý ba năm sau."}
+{"kind": "assign", "speaker": "Nhung", "owner": "Yến", "task": "rà soát điều khoản bảo hành", "deadline": "", "text": "Yến, chị có thể rà soát lại toàn bộ điều khoản bảo hành được không?"}
+{"kind": "idea", "speaker": "Yến", "text": "Có lẽ chúng ta nên cân nhắc ý tưởng về hệ thống tổng đài hiện đại để nâng cao hiệu quả tiếp nhận khách hàng."}
+{"kind": "past", "speaker": "Nhung", "text": "Khảo sát Thủ Đức rồi đấy."}
+{"kind": "commit", "speaker": "Hà", "owner": "Hà", "task": "cấu hình lại máy in mã vạch", "deadline": "trước 5 giờ chiều nay", "text": "Em nghĩ mình sẽ cấu hình lại máy in mã vạch trước 5 giờ chiều nay."}
+{"kind": "assign", "speaker": "Yến", "owner": "Sơn", "task": "đổi nhà in danh thiếp", "deadline": "tuần sau", "text": "Sơn ơi, tuần sau đổi nhà in danh thiếp cho em nhé."}
+{"kind": "question", "speaker": "Yến", "text": "Hệ thống tổng đài của bên hiện tại dùng như thế nào, anh em?"}
+{"kind": "commit", "speaker": "Sơn", "owner": "Sơn", "task": "thiết kế lại trang chủ", "deadline": "", "text": "Mình sẽ chừa công ngồi thiết kế lại trang chủ cho đẹp mắt nè."}
+{"kind": "past", "speaker": "Kiên", "text": "Nha, việc đổi nhà in danh thiếp đã xong từ hồi tuần trước rồi đó."}
+{"kind": "assign", "speaker": "Vy", "owner": "Long", "task": "chạy lại báo cáo chi phí quảng cáo", "deadline": "", "text": "Long ơi, chạy lại báo cáo chi phí quảng cáo cho anh."}
+{"kind": "idea", "speaker": "Sơn", "text": "Sơn nghĩ có thể khảo sát thêm một nhà cung cấp bao bì mới, nhưng chúng ta cần cân nhắc kỹ lưỡng về ưu nhược điểm."}
+{"kind": "commit", "speaker": "Quân", "owner": "Quân", "task": "khảo sát mặt bằng ở Thủ Đức", "deadline": "thứ Sáu", "text": "Em sẽ khảo sát mặt bằng ở Thủ Đức, xong thứ Sáu nhé."}
+{"kind": "commit", "speaker": "Nhung", "owner": "Nhung", "task": "chạy lại báo cáo chi phí quảng cáo", "deadline": "", "text": "Mình chạy lại báo cáo chi phí quảng cáo."}
+{"kind": "info", "speaker": "Kiên", "text": "Hệ thống tổng đài hôm nay lag phết, gọi mãi ko đc thông!"}
+{"kind": "decision", "speaker": "Nhung", "text": "Thống nhất thời gian bảo hành sản phẩm là 12 tháng kể từ ngày mua hàng, bao gồm cả lỗi kỹ thuật và lỗi do người dùng."}
+{"kind": "decision", "speaker": "Quân", "text": "Thưởng cuối năm năm nay là 3 tháng lương, được tính theo mức lương hiện tại."}
+{"kind": "past", "speaker": "Nhung", "text": "Sao lưu dữ liệu khách hàng là xong rồi từ hồi tuần trước."}
+{"kind": "decision", "speaker": "Long", "text": "Thống nhất, tháng tư năm sau, bọn mình mở cửa hàng ở Cần Thơ."}
+{"kind": "commit", "speaker": "Yến", "owner": "Yến", "task": "chụp ảnh sản phẩm mùa hè", "deadline": "trước trưa mai", "text": "Em làm luôn việc chụp ảnh sản phẩm mùa hè trước trưa mai nhé."}
+{"kind": "commit", "speaker": "Kiên", "owner": "Kiên", "task": "rà soát điều khoản bảo hành", "deadline": "ngày 25 tháng 12", "text": "Em rà soát luôn cái điều khoản bảo hành xong đến ngày 25 tháng 12 nhé."}
+{"kind": "decision", "speaker": "Nhung", "text": "Thống nhất ưu tiên tuyến giao hàng bằng đường thủy cho miền Tây."}
+{"kind": "decision", "speaker": "Hà", "text": "Vậy là chúng ta đã thống nhất rồi, tuyến giao hàng miền Tây sẽ là đi đường quốc lộ 1A, nha."}
+{"kind": "idea", "speaker": "Vy", "text": "Chưa biết có ai hứng làm cái hệ thống tổng đài này không, chứ mình thấy cũng hơi mệt."}
+{"kind": "info", "speaker": "Hà", "text": "Hệ thống tổng đài chúng ta giờ làm việc mượt mà hơn nhiều rồi nhé."}
+{"kind": "decision", "speaker": "Hà", "text": "Vậy là chúng ta đã thống nhất về tuyến giao hàng miền Tây rồi, nha."}
+{"kind": "info", "speaker": "Sơn", "text": "Cần Thơ thị trường còn rộng lắm, cơ hội nhiều."}
