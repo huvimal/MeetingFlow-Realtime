@@ -14,7 +14,7 @@ Listen to a Vietnamese meeting, or paste its transcript, and get the tasks with 
 
 ## Results
 
-The model and its settings were fixed before either test was scored.
+The model and its settings were fixed before either test was scored. The whole meetings are the stricter test: the single sentences had already been read for quality when the wording patterns were written, while the meetings were only opened afterwards.
 
 | | Keyword rules | MeetingFlow |
 | --- | ---: | ---: |
