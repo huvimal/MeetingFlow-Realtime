@@ -51,14 +51,14 @@ Rows are the true kind, columns the kind given:
 | --- | ${KINDS.map(() => '---:').join(' | ')} |
 ${confusion}
 `
-if (existsSync(new URL('../data/meetings.jsonl', import.meta.url))) {
-  const list = readFileSync(new URL('../data/meetings.jsonl', import.meta.url), 'utf8').trim().split('\n').map((l) => JSON.parse(l) as { meeting: number; speaker: string; text: string; kind: Kind; owner?: string })
+if (existsSync(new URL('../data/meetings-test.jsonl', import.meta.url))) {
+  const list = readFileSync(new URL('../data/meetings-test.jsonl', import.meta.url), 'utf8').trim().split('\n').map((l) => JSON.parse(l) as { meeting: number; speaker: string; text: string; kind: Kind; owner?: string })
   const who = (m: number) => [...new Set(list.filter((x) => x.meeting === m).map((x) => x.speaker))]
   const g = list.map((x) => classifier.kind(x.text, who(x.meeting)).kind), want = list.map((x) => x.kind)
   report += `
 ## Whole meetings
 
-${new Set(list.map((x) => x.meeting)).size} meetings with ${list.length} sentences, also written by Gemma 2 9B, with greetings, replies and side remarks.
+${new Set(list.map((x) => x.meeting)).size} meetings with ${list.length} sentences, also written by Gemma 2 9B, with greetings, replies and side remarks. Eight other meetings were used during development and are not counted here.
 
 ${table(want, { 'Keyword rules': list.map((x) => byRules(x.text)), 'MeetingFlow': g })}
 
