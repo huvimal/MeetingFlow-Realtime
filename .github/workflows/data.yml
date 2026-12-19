@@ -1,0 +1,37 @@
+# The label "generate" writes the labelled sentences again and prints them to the log.
+name: data
+on:
+  pull_request:
+    types: [labeled]
+permissions:
+  contents: read
+jobs:
+  generate:
+    if: github.event.label.name == 'generate'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {split: train, model: "qwen2.5:7b", part: 0, parts: 6}
+          - {split: train, model: "qwen2.5:7b", part: 1, parts: 6}
+          - {split: train, model: "qwen2.5:7b", part: 2, parts: 6}
+          - {split: train, model: "qwen2.5:7b", part: 3, parts: 6}
+          - {split: train, model: "qwen2.5:7b", part: 4, parts: 6}
+          - {split: train, model: "qwen2.5:7b", part: 5, parts: 6}
+          - {split: test, model: "gemma2:9b", part: 0, parts: 2}
+          - {split: test, model: "gemma2:9b", part: 1, parts: 2}
+    env: {LLM_MODEL: "${{ matrix.model }}", LLM_BASE_URL: "http://127.0.0.1:11434/v1"}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12"}
+      - name: Start Ollama
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama || true
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 60); do curl -fs http://127.0.0.1:11434/api/version && break || sleep 1; done
+          ollama pull "$LLM_MODEL"
+      - run: python tools/generate.py ${{ matrix.split }} ${{ matrix.part }} ${{ matrix.parts }}

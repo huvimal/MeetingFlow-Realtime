@@ -1,0 +1,178 @@
+{"meeting": 0, "speaker": "Hà", "text": "Chào Vy, Quân, mọi người có mặt rồi?", "kind": "other"}
+{"meeting": 0, "speaker": "Vy", "text": "Ừ, chào Hà, chào Quân.", "kind": "other"}
+{"meeting": 0, "speaker": "Quân", "text": "Chào cả hai, sẵn sàng họp.", "kind": "other"}
+{"meeting": 0, "speaker": "Hà", "text": "Vậy chúng ta bắt đầu thôi.", "kind": "other"}
+{"meeting": 0, "speaker": "Hà", "text": "Hôm nay mình tập trung về hệ thống tổng đài và kế hoạch mở cửa hàng ở Cần Thơ.", "kind": "other"}
+{"meeting": 0, "speaker": "Vy", "text": "Tổng đài hiện tại ổn rồi, nhưng có lẽ cần cập nhật thêm một số tính năng mới.", "kind": "other"}
+{"meeting": 0, "speaker": "Quân", "text": "Cần Thơ là thị trường tiềm năng, chúng ta nên đẩy mạnh mở rộng sang đây.", "kind": "other"}
+{"meeting": 0, "speaker": "Hà", "text": "Ừ, tôi đã liên hệ với một số địa điểm tiềm năng ở Cần Thơ.", "kind": "other"}
+{"meeting": 0, "speaker": "Vy", "text": "Thật hay, mình có thể khảo sát thêm về vị trí và thuê mặt bằng.", "kind": "other"}
+{"meeting": 0, "speaker": "Hà", "text": "Vy, bạn có thể làm nhiệm vụ sao lưu dữ liệu khách hàng trước ngày 5/1 không?", "kind": "assign"}
+{"meeting": 0, "speaker": "Vy", "text": "Được rồi, mình sẽ làm ngay sau khi họp xong.", "kind": "commit"}
+{"meeting": 0, "speaker": "Quân", "text": "Mình có thể lập kế hoạch tuyển dụng cho quý tới, ưu tiên nhân viên kỹ thuật.", "kind": "commit"}
+{"meeting": 0, "speaker": "Vy", "text": "Còn vé máy bay đi Hà Nội vào tuần sau, ai có thể đặt hộ mình?", "kind": "question"}
+{"meeting": 0, "speaker": "Hà", "text": "Ờ, mình đặt luôn.", "kind": "commit"}
+{"meeting": 0, "speaker": "Quân", "text": "Rất tốt, chúng ta cần thống nhất về ngày khai trương cửa hàng ở Cần Thơ.", "kind": "other"}
+{"meeting": 0, "speaker": "Vy", "text": "Tháng 4 là phù hợp, thời điểm khách hàng có nhu cầu cao.", "kind": "other"}
+{"meeting": 0, "speaker": "Hà", "text": "Đồng ý, tháng 4 là một lựa chọn tốt.", "kind": "other"}
+{"meeting": 0, "speaker": "Quân", "text": "Vậy chúng ta sẽ tập trung vào chuẩn bị cho khai trương tháng 4, các bạn có đồng ý không?", "kind": "decision"}
+{"meeting": 0, "speaker": "Vy", "text": "Đồng ý.", "kind": "other"}
+{"meeting": 0, "speaker": "Hà", "text": "Đồng ý.", "kind": "other"}
+{"meeting": 0, "speaker": "Quân", "text": "Bây giờ, còn việc chọn nhân viên quản lý cửa hàng, ai có ý kiến?", "kind": "question"}
+{"meeting": 1, "speaker": "Kiên", "text": "Chào Nhung, Long, mọi người khỏe không?", "kind": "other"}
+{"meeting": 1, "speaker": "Nhung", "text": "Ừ, khỏe, chào Kiên.", "kind": "other"}
+{"meeting": 1, "speaker": "Long", "text": "Chào mọi người, khỏe cả.", "kind": "other"}
+{"meeting": 1, "speaker": "Kiên", "text": "Hôm nay mình muốn bàn về nhà cung cấp bao bì mới và tuyến giao hàng miền Tây.", "kind": "other"}
+{"meeting": 1, "speaker": "Nhung", "text": "Vâng, mình đã nghiên cứu một số nhà cung cấp rồi.", "kind": "other"}
+{"meeting": 1, "speaker": "Long", "text": "Mình thấy công ty A có giá cả cạnh tranh, chất lượng ổn.", "kind": "other"}
+{"meeting": 1, "speaker": "Kiên", "text": "Vậy công ty A có đủ đáp ứng nhu cầu của chúng ta không?", "kind": "question"}
+{"meeting": 1, "speaker": "Nhung", "text": "Mình đang liên hệ với họ để xin bảng báo giá chi tiết.", "kind": "other"}
+{"meeting": 1, "speaker": "Long", "text": "Còn tuyến giao hàng miền Tây, mình nghĩ nên hợp tác với đơn vị B.", "kind": "other"}
+{"meeting": 1, "speaker": "Kiên", "text": "Lý do là sao?", "kind": "question"}
+{"meeting": 1, "speaker": "Long", "text": "Họ có mạng lưới phủ rộng và uy tín trong khu vực.", "kind": "other"}
+{"meeting": 1, "speaker": "Kiên", "text": "Ok, mình đồng ý.", "kind": "other"}
+{"meeting": 1, "speaker": "Nhung", "text": "Về việc nhắc khách thanh toán đợt hai, mình sẽ làm thứ Sáu.", "kind": "commit"}
+{"meeting": 1, "speaker": "Kiên", "text": "Ờ, tốt.", "kind": "other"}
+{"meeting": 1, "speaker": "Kiên", "text": "Long, về tuyển dụng quý tới, mọi người có ý kiến gì?", "kind": "question"}
+{"meeting": 1, "speaker": "Long", "text": "Mình nghĩ nên bắt đầu từ ngày 15/1.", "kind": "other"}
+{"meeting": 1, "speaker": "Nhung", "text": "Được.", "kind": "other"}
+{"meeting": 1, "speaker": "Kiên", "text": "Còn điều khoản bảo hành, mọi người có nên rà soát lại không?", "kind": "question"}
+{"meeting": 1, "speaker": "Long", "text": "Mình nghĩ nên, để tránh rắc rối sau này.", "kind": "other"}
+{"meeting": 1, "speaker": "Kiên", "text": "Quyết định là rà soát lại điều khoản bảo hành.", "kind": "decision"}
+{"meeting": 1, "speaker": "Nhung", "text": "Vậy mình sẽ soạn thảo bản soạn thảo.", "kind": "commit"}
+{"meeting": 1, "speaker": "Kiên", "text": "Còn việc tìm kiếm nhà cung cấp cho sản phẩm mới thì sao?", "kind": "question"}
+{"meeting": 1, "speaker": "Nhung", "text": "Mình chưa nghĩ ra cách nào để tìm nhà cung cấp phù hợp.", "kind": "other"}
+{"meeting": 2, "speaker": "Sơn", "text": "Chào Yến, Quân, hôm nay họp nhanh về nhà cung cấp bao bì và mở cửa hàng ở Cần Thơ nhé.", "kind": "other"}
+{"meeting": 2, "speaker": "Yến", "text": "Chào Sơn, Quân, mình ổn, mọi thứ chuẩn bị cho mở cửa hàng Cần Thơ đã ổn định chưa?", "kind": "question"}
+{"meeting": 2, "speaker": "Quân", "text": "Ổn, Sơn hôm qua đã gặp gỡ đại diện nhà cung cấp bao bì, chất lượng ổn, giá cả cũng hợp lý.", "kind": "other"}
+{"meeting": 2, "speaker": "Sơn", "text": "Vâng, mình cũng đã so sánh với vài đơn vị khác, lựa chọn này khá phù hợp.", "kind": "other"}
+{"meeting": 2, "speaker": "Yến", "text": "Thế bao bì đã đặt được chưa, để mình kiểm tra đơn hàng.", "kind": "commit"}
+{"meeting": 2, "speaker": "Sơn", "text": "Chưa đặt, đợi đến khi nào có ý kiến cuối cùng về mẫu mã.", "kind": "other"}
+{"meeting": 2, "speaker": "Quân", "text": "Vậy mình chạy lại báo cáo chi phí quảng cáo cho cửa hàng Cần Thơ.", "kind": "commit"}
+{"meeting": 2, "speaker": "Yến", "text": "Đúng rồi, mình cũng muốn xem chi phí quảng cáo để lên kế hoạch cho đợt mở cửa hàng.", "kind": "other"}
+{"meeting": 2, "speaker": "Sơn", "text": "Quân, bạn nhớ cập nhật chi phí cho mình sớm nhé, cần chuẩn bị ngân sách.", "kind": "assign"}
+{"meeting": 2, "speaker": "Quân", "text": "Ok, mình sẽ làm ngay.", "kind": "commit"}
+{"meeting": 2, "speaker": "Yến", "text": "Sơn, bạn có lên lịch cho việc nhắc khách thanh toán đợt hai chưa?", "kind": "question"}
+{"meeting": 2, "speaker": "Sơn", "text": "Chưa, để mình hẹn ngày mai, nhắn tin nhắc khách thanh toán.", "kind": "commit"}
+{"meeting": 2, "speaker": "Yến", "text": "Ok, mình cũng cần nhắc khách hàng về việc mở rộng cửa hàng ở Cần Thơ.", "kind": "commit"}
+{"meeting": 2, "speaker": "Sơn", "text": "Vậy mình sẽ yêu cầu nhân viên tổng đài viết hướng dẫn chi tiết cho khách hàng về việc mua hàng tại cửa hàng mới.", "kind": "commit"}
+{"meeting": 2, "speaker": "Quân", "text": "Đúng, mình cũng góp ý thêm về việc cập nhật thông tin cửa hàng mới trên website.", "kind": "other"}
+{"meeting": 2, "speaker": "Yến", "text": "Hay lắm, mình sẽ trao đổi với đội ngũ web để cập nhật thông tin nhanh chóng.", "kind": "commit"}
+{"meeting": 2, "speaker": "Sơn", "text": "Như vậy là ổn, chúng ta quyết định sẽ sử dụng nhà cung cấp bao bì này và mở cửa hàng Cần Thơ vào tháng sau.", "kind": "decision"}
+{"meeting": 2, "speaker": "Quân", "text": "Vâng, quyết định chung là tốt nhất.", "kind": "other"}
+{"meeting": 2, "speaker": "Yến", "text": "Thôi, mình ra về trước, mọi người làm việc có kết quả tốt nhé.", "kind": "other"}
+{"meeting": 2, "speaker": "Sơn", "text": "Ok, hẹn gặp lại!", "kind": "other"}
+{"meeting": 2, "speaker": "Quân", "text": "Chào Yến!", "kind": "other"}
+{"meeting": 2, "speaker": "Sơn", "text": "Còn một việc nữa, chưa ai trả lời được câu hỏi: \"Bao bì mới sẽ có thiết kế như thế nào?", "kind": "question"}
+{"meeting": 3, "speaker": "Sơn", "text": "Chào Vy, chào Hà, mọi người khỏe không?", "kind": "other"}
+{"meeting": 3, "speaker": "Vy", "text": "Chào Sơn, chào Hà, khỏe cả!", "kind": "other"}
+{"meeting": 3, "speaker": "Hà", "text": "Chào hai bạn, mình khỏe.", "kind": "other"}
+{"meeting": 3, "speaker": "Sơn", "text": "Hôm nay mình muốn bàn về tuyến giao hàng miền Tây và nhà cung cấp bao bì.", "kind": "other"}
+{"meeting": 3, "speaker": "Vy", "text": "Ừm, mình đã xem qua một số nhà cung cấp bao bì rồi, có vẻ ổn.", "kind": "other"}
+{"meeting": 3, "speaker": "Hà", "text": "Nhà in của anh Bình thì chất lượng cao, mình có thể khảo sát thêm.", "kind": "other"}
+{"meeting": 3, "speaker": "Sơn", "text": "Tốt, mình sẽ liên hệ với anh Bình.", "kind": "commit"}
+{"meeting": 3, "speaker": "Vy", "text": "Mà Sơn, anh có cập nhật chi phí quảng cáo chưa?", "kind": "question"}
+{"meeting": 3, "speaker": "Sơn", "text": "Chưa kịp, mình sẽ chạy lại báo cáo trong tuần này.", "kind": "commit"}
+{"meeting": 3, "speaker": "Hà", "text": "Vậy mình sẽ chụp ảnh sản phẩm mùa hè trước.", "kind": "commit"}
+{"meeting": 3, "speaker": "Sơn", "text": "Chụp ảnh xong nhớ gửi mình ảnh để đăng lên mạng xã hội.", "kind": "assign"}
+{"meeting": 3, "speaker": "Vy", "text": "Ồ, mình nhớ đổi nhà in danh thiếp đầu tuần sau.", "kind": "commit"}
+{"meeting": 3, "speaker": "Hà", "text": "Mình đồng ý, nhà in hiện tại in hơi ố màu.", "kind": "other"}
+{"meeting": 3, "speaker": "Sơn", "text": "Thì mình sẽ đổi nhà in danh thiếp, mình có thể liên hệ với anh Bình luôn.", "kind": "commit"}
+{"meeting": 3, "speaker": "Vy", "text": "Đổi nhà in bao bì và danh thiếp cùng lúc thì tiện lợi.", "kind": "other"}
+{"meeting": 3, "speaker": "Hà", "text": "Thật vậy, vậy quyết định chung là đổi nhà in cả hai loại.", "kind": "decision"}
+{"meeting": 3, "speaker": "Sơn", "text": "Ok, như vậy là ổn.", "kind": "other"}
+{"meeting": 3, "speaker": "Vy", "text": "Vậy còn vấn đề về tuyến giao hàng miền Tây, mình chưa có ý tưởng.", "kind": "other"}
+{"meeting": 3, "speaker": "Hà", "text": "Cần tìm hiểu thêm về khu vực miền Tây, xem nhu cầu ra sao.", "kind": "other"}
+{"meeting": 4, "speaker": "Kiên", "text": "Chào mọi người, chào Quân, chào Sơn!", "kind": "other"}
+{"meeting": 4, "speaker": "Quân", "text": "Chào Kiên, chào Sơn.", "kind": "other"}
+{"meeting": 4, "speaker": "Sơn", "text": "Chào cả hai.", "kind": "other"}
+{"meeting": 4, "speaker": "Kiên", "text": "Hôm nay mình họp để bàn về việc mở cửa hàng ở Cần Thơ.", "kind": "other"}
+{"meeting": 4, "speaker": "Quân", "text": "Đúng rồi, mình cần thống nhất về nhà cung cấp bao bì nữa.", "kind": "other"}
+{"meeting": 4, "speaker": "Sơn", "text": "Mình đã liên lạc với 2 đơn vị cung cấp bao bì ở Cần Thơ rồi.", "kind": "other"}
+{"meeting": 4, "speaker": "Kiên", "text": "Tốt quá, Sơn.", "kind": "other"}
+{"meeting": 4, "speaker": "Kiên", "text": "Cả hai đơn vị có giá cả như thế nào?", "kind": "question"}
+{"meeting": 4, "speaker": "Sơn", "text": "Hai đơn vị này có giá tương đương nhau.", "kind": "other"}
+{"meeting": 4, "speaker": "Quân", "text": "Vậy chọn đơn vị nào?", "kind": "question"}
+{"meeting": 4, "speaker": "Kiên", "text": "Mình nghĩ cứ chọn đơn vị gần cửa hàng hơn để tiện giao hàng.", "kind": "other"}
+{"meeting": 4, "speaker": "Sơn", "text": "Đúng vậy.", "kind": "other"}
+{"meeting": 4, "speaker": "Sơn", "text": "Mình sẽ liên hệ với đơn vị đó ngay.", "kind": "commit"}
+{"meeting": 4, "speaker": "Quân", "text": "Về việc hướng dẫn cho tổng đài, ai làm?", "kind": "question"}
+{"meeting": 4, "speaker": "Kiên", "text": "Mình sẽ làm, trước ngày 5/1.", "kind": "commit"}
+{"meeting": 4, "speaker": "Quân", "text": "Ok, tốt quá.", "kind": "other"}
+{"meeting": 4, "speaker": "Kiên", "text": "Về trang chủ, ai thiết kế lại?", "kind": "question"}
+{"meeting": 4, "speaker": "Sơn", "text": "Mình sẽ làm, tuần sau.", "kind": "commit"}
+{"meeting": 4, "speaker": "Quân", "text": "Chắc là ok.", "kind": "other"}
+{"meeting": 4, "speaker": "Kiên", "text": "Bên cạnh việc mở cửa hàng ở Cần Thơ, mình cũng cần có mặt tại Hà Nội để bàn về hợp tác với công ty xxxxx.", "kind": "other"}
+{"meeting": 4, "speaker": "Quân", "text": "Vậy ai đặt vé máy bay đi Hà Nội?", "kind": "question"}
+{"meeting": 4, "speaker": "Sơn", "text": "Mình đặt.", "kind": "commit"}
+{"meeting": 4, "speaker": "Kiên", "text": "Còn về việc mở rộng bán hàng online, chúng ta chưa có kế hoạch cụ thể.", "kind": "other"}
+{"meeting": 4, "speaker": "Quân", "text": "Mình sẽ tìm hiểu thêm về các nền tảng bán hàng online.", "kind": "commit"}
+{"meeting": 4, "speaker": "Sơn", "text": "Còn về chi phí cho việc mở rộng này, ai tính toán?", "kind": "question"}
+{"meeting": 5, "speaker": "Kiên", "text": "Chào mọi người, buổi họp sáng nay về hệ thống tổng đài và nhà cung cấp bao bì.", "kind": "other"}
+{"meeting": 5, "speaker": "Hà", "text": "Chào Kiên, chào Nhung.", "kind": "other"}
+{"meeting": 5, "speaker": "Nhung", "text": "Chào cả hai.", "kind": "other"}
+{"meeting": 5, "speaker": "Kiên", "text": "Mình muốn nhắc lại về việc sao lưu dữ liệu khách hàng.", "kind": "other"}
+{"meeting": 5, "speaker": "Nhung", "text": "Vâng, mình sẽ làm việc này trong vòng 3 ngày nữa.", "kind": "commit"}
+{"meeting": 5, "speaker": "Kiên", "text": "Cảm ơn Nhung.", "kind": "other"}
+{"meeting": 5, "speaker": "Hà", "text": "Bên cạnh đó, mình cũng muốn nhờ Kiên kiểm tra hóa đơn điện tháng này.", "kind": "assign"}
+{"meeting": 5, "speaker": "Kiên", "text": "Ổn, mình sẽ làm ngay chiều nay.", "kind": "commit"}
+{"meeting": 5, "speaker": "Hà", "text": "Cảm ơn Kiên.", "kind": "other"}
+{"meeting": 5, "speaker": "Nhung", "text": "Bên mình đã liên lạc với khách hàng, nhắc họ thanh toán đợt hai.", "kind": "other"}
+{"meeting": 5, "speaker": "Kiên", "text": "Tốt quá, vậy là mọi thứ đang trôi chảy.", "kind": "other"}
+{"meeting": 5, "speaker": "Hà", "text": "Về nhà cung cấp bao bì, chúng ta đã thống nhất với bên nào chưa?", "kind": "question"}
+{"meeting": 5, "speaker": "Kiên", "text": "Chưa, mình vẫn đang so sánh các đơn giá và chất lượng.", "kind": "other"}
+{"meeting": 5, "speaker": "Hà", "text": "Có lẽ nên gấp rút hoàn thành việc này.", "kind": "other"}
+{"meeting": 5, "speaker": "Nhung", "text": "Ừ, để đảm bảo không xảy ra gián đoạn trong việc cung cấp bao bì.", "kind": "other"}
+{"meeting": 5, "speaker": "Kiên", "text": "Nên mình sẽ tìm hiểu kỹ hơn về các nhà cung cấp và đưa ra quyết định cuối cùng vào buổi chiều.", "kind": "commit"}
+{"meeting": 5, "speaker": "Hà", "text": "Được, vậy mình sẽ đợi kết quả.", "kind": "other"}
+{"meeting": 5, "speaker": "Kiên", "text": "Có vấn đề gì liên quan đến hệ thống tổng đài hay nhà cung cấp bao bì, mọi người cứ liên lạc với mình.", "kind": "other"}
+{"meeting": 5, "speaker": "Nhung", "text": "Ok.", "kind": "other"}
+{"meeting": 5, "speaker": "Hà", "text": "Cảm ơn mọi người.", "kind": "other"}
+{"meeting": 6, "speaker": "Nhung", "text": "Chào mọi người, họp nhanh xíu về nhà cung cấp bao bì và hệ thống tổng đài.", "kind": "other"}
+{"meeting": 6, "speaker": "Long", "text": "Chào Nhung, chào Sơn.", "kind": "other"}
+{"meeting": 6, "speaker": "Sơn", "text": "Chào cả hai.", "kind": "other"}
+{"meeting": 6, "speaker": "Nhung", "text": "Mình đã liên hệ mấy nhà cung cấp bao bì rồi, có mấy cái báo giá cũng khả thi.", "kind": "other"}
+{"meeting": 6, "speaker": "Long", "text": "Ờ, mình cũng xem qua rồi.", "kind": "other"}
+{"meeting": 6, "speaker": "Nhung", "text": "Về hệ thống tổng đài thì sao, Sơn có tìm được nhà cung cấp nào tốt chưa?", "kind": "question"}
+{"meeting": 6, "speaker": "Sơn", "text": "Chưa tìm được cái nào ưng ý lắm.", "kind": "other"}
+{"meeting": 6, "speaker": "Nhung", "text": "Mình nghĩ mình nên so sánh kỹ lưỡng giữa mấy nhà cung cấp khác.", "kind": "other"}
+{"meeting": 6, "speaker": "Long", "text": "Đồng ý, phải chọn cái phù hợp với nhu cầu công ty.", "kind": "other"}
+{"meeting": 6, "speaker": "Nhung", "text": "Nên mình làm ra một bảng so sánh chi tiết.", "kind": "commit"}
+{"meeting": 6, "speaker": "Sơn", "text": "Ờ, mình làm luôn sáng thứ Hai.", "kind": "commit"}
+{"meeting": 6, "speaker": "Long", "text": "Nhung, sao lưu dữ liệu khách hàng chưa xong?", "kind": "question"}
+{"meeting": 6, "speaker": "Nhung", "text": "Dạ, mình quên mất.", "kind": "other"}
+{"meeting": 6, "speaker": "Nhung", "text": "Sáng thứ Hai mình làm luôn.", "kind": "commit"}
+{"meeting": 6, "speaker": "Sơn", "text": "Về danh thiếp, mình nghĩ nên đổi nhà in, cái cũ in mờ quá.", "kind": "other"}
+{"meeting": 6, "speaker": "Long", "text": "Ờ, mình cũng nghĩ vậy.", "kind": "other"}
+{"meeting": 6, "speaker": "Long", "text": "Trước thứ Tư mình đặt đổi.", "kind": "commit"}
+{"meeting": 6, "speaker": "Sơn", "text": "Mình sẽ liên hệ ngay.", "kind": "commit"}
+{"meeting": 6, "speaker": "Long", "text": "Nhung, cái vé máy bay đi Hà Nội chưa đặt?", "kind": "question"}
+{"meeting": 6, "speaker": "Nhung", "text": "Chưa ạ.", "kind": "other"}
+{"meeting": 6, "speaker": "Long", "text": "Nên đặt sớm, phòng trường hợp hết vé.", "kind": "other"}
+{"meeting": 6, "speaker": "Nhung", "text": "Dạ, mình sẽ đặt ngay.", "kind": "commit"}
+{"meeting": 6, "speaker": "Sơn", "text": "Vậy là xong, có quyết định chung về đổi nhà in danh thiếp trước thứ Tư.", "kind": "decision"}
+{"meeting": 6, "speaker": "Long", "text": "Phải, và cần đặt vé máy bay đi Hà Nội sớm.", "kind": "other"}
+{"meeting": 6, "speaker": "Nhung", "text": "Vậy còn về hệ thống tổng đài, chưa ai đưa ra ý kiến cụ thể.", "kind": "other"}
+{"meeting": 7, "speaker": "Quân", "text": "Chào Yến, Sơn, chào cả hai.", "kind": "other"}
+{"meeting": 7, "speaker": "Yến", "text": "Chào Quân, chào Sơn.", "kind": "other"}
+{"meeting": 7, "speaker": "Sơn", "text": "Chào mọi người.", "kind": "other"}
+{"meeting": 7, "speaker": "Quân", "text": "Hôm nay mình muốn họp ngắn về vấn đề nhà cung cấp bao bì.", "kind": "other"}
+{"meeting": 7, "speaker": "Yến", "text": "Ừ, vâng.", "kind": "other"}
+{"meeting": 7, "speaker": "Quân", "text": "Hiện tại bao bì đang bị lỗi, không rõ do nhà cung cấp hay do cách sử dụng.", "kind": "other"}
+{"meeting": 7, "speaker": "Sơn", "text": "Mình đã liên lạc với nhà cung cấp, họ bảo bảo hành 6 tháng kể từ ngày mua.", "kind": "other"}
+{"meeting": 7, "speaker": "Yến", "text": "Thế thì bao bì lỗi này có nằm trong thời gian bảo hành không?", "kind": "question"}
+{"meeting": 7, "speaker": "Sơn", "text": "Còn phải kiểm tra hóa đơn xem ngày mua bao bì.", "kind": "other"}
+{"meeting": 7, "speaker": "Quân", "text": "Vậy Sơn anh kiểm tra hóa đơn điện tháng này, ngày 25 tháng 12 nhé.", "kind": "assign"}
+{"meeting": 7, "speaker": "Sơn", "text": "Được rồi, mình sẽ kiểm tra.", "kind": "commit"}
+{"meeting": 7, "speaker": "Yến", "text": "Còn về máy in mã vạch, nó cũng bị lỗi liên tục.", "kind": "other"}
+{"meeting": 7, "speaker": "Quân", "text": "Vâng, mình đã thử cấu hình lại nhưng vẫn không được.", "kind": "other"}
+{"meeting": 7, "speaker": "Yến", "text": "Vậy Sơn anh cấu hình lại máy in trước trưa mai nhé.", "kind": "assign"}
+{"meeting": 7, "speaker": "Sơn", "text": "Ok, mình sẽ cố gắng.", "kind": "commit"}
+{"meeting": 7, "speaker": "Quân", "text": "Chắc là phải đổi nhà in danh thiếp rồi, cái nhà in cũ không uy tín.", "kind": "other"}
+{"meeting": 7, "speaker": "Yến", "text": "Đúng rồi, mình nhớ công ty bên cạnh có nhà in danh thiếp rất tốt.", "kind": "other"}
+{"meeting": 7, "speaker": "Sơn", "text": "Vậy mình sẽ tìm hiểu về nhà in mới.", "kind": "commit"}
+{"meeting": 7, "speaker": "Quân", "text": "Về vấn đề bao bì, mình nghĩ chúng ta nên yêu cầu nhà cung cấp đổi mới toàn bộ.", "kind": "other"}
+{"meeting": 7, "speaker": "Yến", "text": "Đồng ý.", "kind": "other"}
+{"meeting": 7, "speaker": "Sơn", "text": "Đồng ý.", "kind": "other"}
+{"meeting": 7, "speaker": "Quân", "text": "Còn về thời gian sửa chữa bao bì, nhà cung cấp có báo thời gian cụ thể không?", "kind": "question"}
+{"meeting": 7, "speaker": "Sơn", "text": "Không, anh ấy bảo sẽ báo sau khi kiểm tra hóa đơn.", "kind": "other"}

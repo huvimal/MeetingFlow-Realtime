@@ -1,0 +1,135 @@
+info | Vâng ạ.
+info | Dạ vâng.
+info | Dạ được chị.
+info | Ok anh.
+info | Ok, rõ rồi.
+info | Cảm ơn em.
+info | Cảm ơn mọi người nhé.
+info | Đúng rồi.
+info | Chuẩn luôn.
+info | Ừ, anh hiểu.
+info | Chào cả nhà.
+info | Mọi người nghe rõ không ạ?
+info | Nghe rõ rồi em.
+info | Mình bắt đầu nhé.
+info | Mình vào việc luôn nhé.
+info | Hôm nay có hai nội dung chính.
+info | Chuyển sang phần tiếp theo nha.
+info | Giờ tới phần của kho.
+info | Em xin phép trình bày.
+info | Để em chia sẻ màn hình.
+info | Mọi người thấy màn hình của em chưa?
+info | Thấy rồi.
+info | Tốt quá.
+info | Nghe hợp lý đó.
+info | Em đồng ý.
+info | Mình cũng nghĩ vậy.
+info | Để em nghĩ thêm đã.
+info | Cái này hay nè.
+info | Xin lỗi em vào trễ.
+info | Không sao.
+info | Còn ai có ý kiến gì không?
+info | Không còn gì thì mình dừng ở đây nhé.
+info | Hẹn gặp lại mọi người.
+info | Chúc cả nhà cuối tuần vui vẻ.
+info | Tạm biệt nha.
+info | Haha đúng là vậy thật.
+info | Ý em là như thế này.
+info | Anh nói tiếp đi.
+info | Em nghe ạ.
+info | Dạ em nhận được rồi ạ.
+info | Được, cứ vậy đi.
+info | Để xem đã.
+info | Khoan, cho em hỏi chút.
+info | Em xong phần của em rồi ạ.
+commit | Để em làm.
+commit | Để mình lo cho.
+commit | Để anh xem rồi báo lại.
+commit | Em làm luôn.
+commit | Mình làm ngay đây.
+commit | Em sẽ gửi sau buổi họp.
+commit | Việc đó để em.
+commit | Em nhận việc này ạ.
+commit | Mình xử lý trong ngày mai.
+commit | Vâng, em sẽ làm xong trước thứ Sáu.
+commit | Dạ, để em gọi lại cho khách.
+commit | Ok, mình sẽ liên hệ bên đó.
+commit | Được, anh sẽ kiểm tra lại.
+commit | Vậy em sẽ tìm thêm nhà cung cấp.
+commit | Chưa xong, em sẽ làm tiếp chiều nay.
+commit | Mình có thể lo phần in ấn.
+commit | Vậy để chị hỏi lại phòng tài chính.
+commit | Em đặt phòng luôn nhé.
+commit | Rồi, mình gửi ngay.
+commit | Em cố gắng xong trước cuối tuần.
+assign | Minh làm giúp chị phần này nhé.
+assign | Vậy Lan gửi cho khách nhé.
+assign | Nhờ Tuấn xem lại giúp.
+assign | Em gửi file cho anh trước trưa mai nhé.
+assign | Nhớ gửi ảnh cho chị sau khi chụp xong nhé.
+assign | Trang, em phụ trách phần này được không?
+assign | Chị cũng muốn nhờ Đức soạn hợp đồng.
+assign | Anh cần Khoa gửi số liệu trong hôm nay.
+assign | Phần đó Mai lo giúp nhé.
+assign | Giao cho Bảo xử lý nha.
+question | Ai làm phần này?
+question | Phần in ấn ai lo?
+question | Vậy ai gọi cho khách?
+question | Giá bao nhiêu vậy?
+question | Lý do là gì?
+question | Đã gửi cho khách chưa?
+question | Bên kia trả lời chưa Minh?
+question | Chọn màu nào?
+question | Mình nên làm gì tiếp?
+question | Còn vấn đề chi phí thì sao?
+question | Có kịp tiến độ không?
+question | Minh, em gửi báo giá chưa?
+question | Hợp đồng ký xong chưa?
+question | Về lịch ra mắt, mọi người có ý kiến gì?
+decision | Vậy chốt phương án hai.
+decision | Quyết định là giữ giá cũ.
+decision | Ok, mình chốt vậy nhé.
+decision | Thống nhất họp vào sáng thứ Hai hằng tuần.
+decision | Vậy chúng ta sẽ dùng phần mềm mới từ tháng sau.
+decision | Cả nhóm đồng ý ra mắt vào tháng 3.
+idea | Mình nghĩ nên đổi nhà cung cấp.
+idea | Theo em nên thử trước ở một cửa hàng.
+idea | Có lẽ mình nên làm sớm hơn.
+idea | Chắc phải đổi máy in mới thôi.
+idea | Mình có thể thử cách khác.
+info | Chưa, em vẫn đang so sánh giá.
+info | Chưa gửi anh ạ.
+info | Chưa có thông tin gì thêm.
+info | Giá hai bên ngang nhau.
+info | Em đang chờ khách trả lời.
+info | Mình đang liên hệ với bên vận chuyển.
+info | Họ báo sẽ trả lời sau.
+info | Máy in lại hỏng rồi.
+info | Chị sẽ đợi tin của em.
+info | Hôm nay mình bàn về lịch ra mắt và giá bán.
+info | Hôm nay họp nhanh về kho hàng nhé.
+past | Mình đã xem qua rồi.
+past | Em đã thử nhưng không được.
+past | Em vừa gọi cho khách rồi.
+past | Anh đã gặp bên đó hôm qua.
+info | Chào anh, chào chị.
+info | Chào Lan, chào Minh.
+info | Chào hai bạn, mình khỏe.
+info | Chào mọi người, hôm nay mọi người thế nào?
+info | Anh Khoa khỏe không?
+info | Mọi người vào đủ chưa?
+info | Đồng ý.
+info | Em đồng ý ạ.
+info | Ok, mình đồng ý.
+info | Đồng ý, cách đó hợp lý.
+info | Nhất trí.
+info | Chúng ta cần thống nhất về giá bán.
+info | Phần này chưa quyết định được.
+commit | Chiều mai mình làm.
+commit | Thứ Hai em gửi.
+commit | Vậy em soạn lại hợp đồng.
+commit | Mình cũng cần gọi cho bên in để hỏi giá.
+decision | Vậy quyết định chung là tăng giá từ tháng 3.
+decision | Vậy là xong, quyết định đổi phần mềm kế toán.
+question | Chúng ta đã chốt giá chưa?
+question | Mình đã thống nhất mẫu đồng phục chưa?
